@@ -40,6 +40,12 @@ faq:
 - question: Do Agent 365 spending policies cover AI Builder usage?
   answer: No. Microsoft says these resource policies exclude AI Builder usage and
     advises keeping workloads that depend on it on their existing setup.
+animation:
+  video: /assets/img/animations/a4dbe736335e80322610f67f-en.mp4
+  poster: /assets/img/animations/a4dbe736335e80322610f67f-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step sequence shows running two test conversations in Copilot Studio Preview, reading the credit estimate for each conversation, then dividing total credits including retries by resolved tasks."
 ---
 
 ## TL;DR

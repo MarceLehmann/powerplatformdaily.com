@@ -706,5 +706,15 @@
     "gif": false,
     "reason": "The post describes a broad conversation design pattern with more than five stages, so a correct GIF sequence would need too many steps.",
     "at": "2026-11-28"
+  },
+  "a4dbe736335e80322610f67f": {
+    "gif": true,
+    "reason": "The post gives a concrete 3 stage maker workflow for estimating pilot costs from test conversations.",
+    "at": "2026-11-28",
+    "evidence": [
+      "run two test conversations for the same task",
+      "read the Preview credit estimate on each",
+      "divide total credits including retries by resolved tasks"
+    ]
   }
 }

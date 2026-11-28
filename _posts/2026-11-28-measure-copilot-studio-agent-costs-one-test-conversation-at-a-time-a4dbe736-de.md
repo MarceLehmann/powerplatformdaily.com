@@ -40,6 +40,12 @@ faq:
 - question: Decken Agent 365 Ausgabenrichtlinien auch AI Builder Nutzungen ab?
   answer: Nein. Diese Ressourcenrichtlinien schliessen AI Builder laut Microsoft aus;
     abhängige Workloads sollten auf dem bestehenden Setup bleiben.
+animation:
+  video: /assets/img/animations/a4dbe736335e80322610f67f-de.mp4
+  poster: /assets/img/animations/a4dbe736335e80322610f67f-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit 3 Schritten zeigt, wie man in Copilot Studio Preview zwei Testunterhaltungen ausfuehrt, die Credit-Schaetzung je Unterhaltung abliest und dann die Gesamtcredits inklusive Wiederholungen durch geloeste Aufgaben teilt."
 ---
 
 ## TL;DR

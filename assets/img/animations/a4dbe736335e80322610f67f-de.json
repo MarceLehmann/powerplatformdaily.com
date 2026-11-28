@@ -1,0 +1,38 @@
+{
+ "title": "Pilotkosten aus Testchats schaetzen",
+ "subtitle": "Nutze Schaetzungen aus Testunterhaltungen und berechne dann eine Pilotkennzahl aus Credits und geloesten Aufgaben.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Zwei Testunterhaltungen ausfuehren",
+   "actions": [
+    "Agent testen"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "search",
+   "productLabel": "Copilot Studio",
+   "title": "Jede Credit-Schaetzung ablesen",
+   "actions": [
+    "Preview credit estimate"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "table",
+   "productLabel": "Pilotkennzahl",
+   "title": "Credits durch geloeste Aufgaben teilen",
+   "actions": [
+    "Gesamtcredits teilen",
+    "inklusive Wiederholungen",
+    "geloeste Aufgaben"
+   ]
+  }
+ ],
+ "punchline": [
+  "Pilotkennzahl berechnen"
+ ]
+}

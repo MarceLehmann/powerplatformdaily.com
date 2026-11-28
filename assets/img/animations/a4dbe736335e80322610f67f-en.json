@@ -1,0 +1,41 @@
+{
+ "title": "Estimate pilot cost from test chats",
+ "subtitle": "Use test conversation estimates, then calculate a pilot metric from total credits and resolved tasks.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Run two test conversations",
+   "actions": [
+    "test an agent"
+   ],
+   "evidence": "run two test conversations for the same task"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "search",
+   "productLabel": "Copilot Studio",
+   "title": "Read each credit estimate",
+   "actions": [
+    "Preview credit estimate"
+   ],
+   "evidence": "read the Preview credit estimate on each"
+  },
+  {
+   "product": "generic",
+   "icon": "table",
+   "productLabel": "Pilot metric",
+   "title": "Divide credits by resolved tasks",
+   "actions": [
+    "divide total credits",
+    "including retries",
+    "resolved tasks"
+   ],
+   "evidence": "divide total credits including retries by resolved tasks"
+  }
+ ],
+ "punchline": [
+  "Forecast a pilot metric"
+ ]
+}
