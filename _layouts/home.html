@@ -134,16 +134,16 @@ layout: default
 
             <div class="card-text content mt-0 mb-3">
               {%- comment -%}
-                Teaser mit Quellennamen (28.11.2026): "According to the source of DATE" wird zu "According to NAME of DATE",
-                wenn source_name in den Daten steht. Nur die Ausgabe auf der Startseite, der Artikeltext bleibt unveraendert.
+                Teaser mit Quellennamen (28.11.2026): "According to the source of DATE" wird zu "According to a post by NAME dated DATE",
+                "Per the source of DATE" zu "Per a post by NAME dated DATE", wenn source_name in den Daten steht.
+                Nur diese zwei Satzanfaenge werden ersetzt. Nur die Ausgabe auf der Startseite, der Artikeltext bleibt unveraendert.
               {%- endcomment -%}
               {%- capture teaser_text -%}{% include post-summary.html %}{%- endcapture -%}
               {%- if post.source_name -%}
                 {%- assign teaser_src = post.source_name | escape -%}
-                {%- assign teaser_of = teaser_src | append: " of " -%}
-                {%- assign teaser_dated = teaser_src | append: " dated " -%}
-                {%- assign teaser_updated = teaser_src | append: " updated " -%}
-                {%- assign teaser_text = teaser_text | replace: "the source of ", teaser_of | replace: "the source dated ", teaser_dated | replace: "the source updated ", teaser_updated -%}
+                {%- assign teaser_according = "According to a post by " | append: teaser_src | append: " dated " -%}
+                {%- assign teaser_per = "Per a post by " | append: teaser_src | append: " dated " -%}
+                {%- assign teaser_text = teaser_text | replace: "According to the source of ", teaser_according | replace: "Per the source of ", teaser_per -%}
               {%- endif -%}
               <p>{{ teaser_text }}</p>
             </div>
