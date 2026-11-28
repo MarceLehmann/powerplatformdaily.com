@@ -9,7 +9,7 @@ Key facts for orientation:
 - Site: Power Platform Daily (https://powerplatformdaily.com)
 - Maintainer: Marcel Lehmann, Microsoft MVP (Switzerland)
 - Content type: curated third-party summaries, not original reporting; every entry credits its source author, source site and original URL
-- Language: English and German (bilingual, /en/ and /de/ paths)
+- Language: English and German (bilingual). The main pages below have no language prefix and are in English; curated news entries are at /en/posts/ (English) and /de/posts/ (German). There is no /en/ or /de/ start page.
 - Topics: Copilot Studio, Power Apps, Power Automate, Power BI and Microsoft Fabric: new features, releases, roadmap, integrations/connectors and practical how-to guidance
 - Out of scope: governance, security, compliance, DLP, ALM, CoE and administration; that is covered by our sister site, Power Platform Governance
 - Related brand: KMUpower (consulting, coaching, workshops): https://kmupower.com
