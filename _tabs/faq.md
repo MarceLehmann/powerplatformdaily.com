@@ -4,7 +4,7 @@ title: FAQ
 icon: fas fa-circle-question
 order: 2
 permalink: /faq/
-description: "Frequently asked questions about Power Platform Daily: what this site is, how we curate, and the basics of Copilot Studio, Power Apps, Power Automate, Power BI and Fabric."
+description: "FAQ about Power Platform Daily: what the site is, how we curate, and basics on Copilot Studio, Power Apps, Power Automate, Power BI and Fabric."
 ---
 
 ## About this site
