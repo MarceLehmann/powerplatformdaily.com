@@ -39,6 +39,12 @@ faq:
 - question: Wie soll Power Automate eine Dataverse-Spalte für die Delegierung befüllen?
   answer: Ein bestehender Power Automate-Cloudflow kopiert den aktuellen Wert aus
     der Zahlen- oder Auswahlspalte in die dedizierte Textspalte.
+animation:
+  video: /assets/img/animations/f36a05dc6dbcad72185b008f-de.mp4
+  poster: /assets/img/animations/f36a05dc6dbcad72185b008f-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt das Erstellen einer dedizierten Dataverse-Spalte vom Typ Einzeiliger Text, das Kopieren von Zahlen oder Auswahlwerten mit einem bestehenden Power Automate-Cloudflow und das Filtern der Power Apps Canvas-App gegen diese Spalte."
 ---
 
 ## TL;DR

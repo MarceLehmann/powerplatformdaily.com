@@ -1,0 +1,43 @@
+{
+ "title": "Filter with a Dataverse text column",
+ "subtitle": "Create a text column, keep it updated, then filter the app against it.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Create a dedicated text column",
+   "actions": [
+    "Single line of text",
+    "Dataverse column"
+   ],
+   "evidence": "create a dedicated Single line of text column"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Copy values into the text column",
+   "actions": [
+    "cloud flow",
+    "copy values"
+   ],
+   "evidence": "Use an existing Power Automate cloud flow to copy the current Number or Choice value into the dedicated text column."
+  },
+  {
+   "product": "powerapps",
+   "icon": "filter",
+   "productLabel": "Power Apps",
+   "title": "Filter the canvas app on that column",
+   "actions": [
+    "Filter",
+    "canvas app"
+   ],
+   "evidence": "Filter the canvas app against that column when its delegable operations better match the required query"
+  }
+ ],
+ "punchline": [
+  "More reliable filtering",
+  "as records grow"
+ ]
+}

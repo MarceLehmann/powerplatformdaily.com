@@ -1,0 +1,40 @@
+{
+ "title": "Mit Dataverse-Textspalte filtern",
+ "subtitle": "Textspalte erstellen, aktuell halten und die App dagegen filtern.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Dedizierte Textspalte erstellen",
+   "actions": [
+    "Einzeiliger Text",
+    "Dataverse-Spalte"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Werte in die Textspalte kopieren",
+   "actions": [
+    "Cloudflow",
+    "Werte kopieren"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "filter",
+   "productLabel": "Power Apps",
+   "title": "Canvas-App dagegen filtern",
+   "actions": [
+    "Filter",
+    "Canvas-App"
+   ]
+  }
+ ],
+ "punchline": [
+  "Zuverlaessiger filtern",
+  "bei mehr Datensaetzen"
+ ]
+}

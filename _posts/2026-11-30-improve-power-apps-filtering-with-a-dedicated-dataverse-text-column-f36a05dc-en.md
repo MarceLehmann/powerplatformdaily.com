@@ -38,6 +38,12 @@ faq:
 - question: How should Power Automate populate a Dataverse delegation column?
   answer: Use an existing Power Automate cloud flow to copy the current Number or
     Choice value into the dedicated text column.
+animation:
+  video: /assets/img/animations/f36a05dc6dbcad72185b008f-en.mp4
+  poster: /assets/img/animations/f36a05dc6dbcad72185b008f-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows creating a dedicated Dataverse Single line of text column, copying Number or Choice values into it with an existing Power Automate cloud flow, and filtering the Power Apps canvas app against that column."
 ---
 
 ## TL;DR

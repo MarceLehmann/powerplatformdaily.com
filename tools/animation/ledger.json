@@ -721,5 +721,15 @@
     "gif": false,
     "reason": "The post is troubleshooting guidance and a list of causes and fixes, but it does not state a concrete 3 to 5 stage procedure in order.",
     "at": "2026-11-29"
+  },
+  "f36a05dc6dbcad72185b008f": {
+    "gif": true,
+    "reason": "The post describes a concrete 3 stage setup and usage sequence: create a text column, populate it via Power Automate, then filter the app against it.",
+    "at": "2026-12-01",
+    "evidence": [
+      "create a dedicated Single line of text column",
+      "Use an existing Power Automate cloud flow to copy the current Number or Choice value into the dedicated text column.",
+      "Filter the canvas app against that column when its delegable operations better match the required query"
+    ]
   }
 }
