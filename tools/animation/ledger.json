@@ -731,5 +731,10 @@
       "Use an existing Power Automate cloud flow to copy the current Number or Choice value into the dedicated text column.",
       "Filter the canvas app against that column when its delegable operations better match the required query"
     ]
+  },
+  "0dd8819f88b0ff1a7dd67296": {
+    "gif": false,
+    "reason": "This is a product update summary with feature changes and an example, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-01"
   }
 }
