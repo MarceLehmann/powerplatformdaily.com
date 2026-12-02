@@ -42,6 +42,12 @@ faq:
 - question: Why is Microsoft Loop a poor choice for a long-term knowledge base?
   answer: Loop files use a complex format, are hard to migrate, and can live in varying
     places such as OneDrive or SharePoint Embedded, which complicates long-term management.
+animation:
+  video: /assets/img/animations/96a9e591c9fd1495df4d3f79-en.mp4
+  poster: /assets/img/animations/96a9e591c9fd1495df4d3f79-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows creating a SharePoint knowledge base from the New menu, choosing Knowledge base, then starting empty, importing content, or using Copilot to create a structure."
 ---
 
 ## TL;DR

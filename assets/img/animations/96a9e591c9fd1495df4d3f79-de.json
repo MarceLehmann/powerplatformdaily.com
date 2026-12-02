@@ -1,0 +1,39 @@
+{
+ "title": "SharePoint-Wissensdatenbank erstellen",
+ "subtitle": "Neu-Menue oeffnen, Wissensdatenbank waehlen und dann den Startweg festlegen.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "doc",
+   "productLabel": "SharePoint",
+   "title": "Neu-Menue auf der Site oeffnen",
+   "actions": [
+    "Neu-Menue",
+    "SharePoint-Site"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "doc",
+   "productLabel": "SharePoint",
+   "title": "Wissensdatenbank waehlen",
+   "actions": [
+    "Wissensdatenbank"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "play",
+   "productLabel": "SharePoint",
+   "title": "Startoption auswaehlen",
+   "actions": [
+    "leer starten",
+    "Markdown importieren",
+    "Copilot nutzen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Markdown an einem Ort"
+ ]
+}

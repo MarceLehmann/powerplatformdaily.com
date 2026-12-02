@@ -1,0 +1,42 @@
+{
+ "title": "Create a SharePoint knowledge base",
+ "subtitle": "Use the New menu, choose Knowledge base, then pick how to start.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "doc",
+   "productLabel": "SharePoint",
+   "title": "Open the New menu on a site",
+   "actions": [
+    "New menu",
+    "SharePoint site"
+   ],
+   "evidence": "Use the New menu on a SharePoint site"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "doc",
+   "productLabel": "SharePoint",
+   "title": "Choose Knowledge base",
+   "actions": [
+    "Knowledge base"
+   ],
+   "evidence": "choose Knowledge base"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "play",
+   "productLabel": "SharePoint",
+   "title": "Pick a starting option",
+   "actions": [
+    "start empty",
+    "import Markdown",
+    "let Copilot create"
+   ],
+   "evidence": "then start empty, import Markdown, Confluence or classic wiki content, or let Copilot create a structure."
+  }
+ ],
+ "punchline": [
+  "Markdown in one place"
+ ]
+}

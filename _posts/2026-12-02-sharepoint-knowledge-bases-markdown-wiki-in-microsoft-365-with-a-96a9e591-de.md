@@ -43,6 +43,12 @@ faq:
   answer: Loop-Dateien haben ein komplexes Format, sind schwer zu migrieren und können
     an wechselnden Orten wie OneDrive oder SharePoint Embedded liegen, was langfristige
     Verwaltung erschwert.
+animation:
+  video: /assets/img/animations/96a9e591c9fd1495df4d3f79-de.mp4
+  poster: /assets/img/animations/96a9e591c9fd1495df4d3f79-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt das Erstellen einer SharePoint-Wissensdatenbank ueber das Neu-Menue, die Auswahl von Wissensdatenbank und danach leer starten, Inhalte importieren oder Copilot fuer eine Struktur nutzen."
 ---
 
 ## TL;DR

@@ -747,5 +747,20 @@
       "Every card returns to its Default value and the form's Unsaved flag turns false.",
       "Chain NewForm after ResetForm to stay on a blank new-item form."
     ]
+  },
+  "b9411123afbaf6be15107fd5": {
+    "gif": false,
+    "reason": "The post is a comparison of eight options with costs and timings, not one concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-02"
+  },
+  "96a9e591c9fd1495df4d3f79": {
+    "gif": true,
+    "reason": "The post gives a concrete 3 step setup path for creating a SharePoint knowledge base from the New menu.",
+    "at": "2026-12-02",
+    "evidence": [
+      "Use the New menu on a SharePoint site",
+      "choose Knowledge base",
+      "then start empty, import Markdown, Confluence or classic wiki content, or let Copilot create a structure."
+    ]
   }
 }
