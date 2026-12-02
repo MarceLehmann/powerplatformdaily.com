@@ -1,0 +1,53 @@
+{
+ "title": "Reset a Power Apps form safely",
+ "subtitle": "Use Cancel, ResetForm, Unsaved, and NewForm in the right order.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Click Cancel on the form",
+   "actions": [
+    "Cancel button",
+    "OnSelect"
+   ],
+   "evidence": "Add ResetForm to the Cancel button's OnSelect"
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Reset fields to saved values",
+   "actions": [
+    "ResetForm(FormName)",
+    "Default value"
+   ],
+   "evidence": "Run ResetForm(FormName) from a behavior property such as OnSelect. Every card returns to its Default value"
+  },
+  {
+   "product": "powerapps",
+   "icon": "key",
+   "productLabel": "Power Apps",
+   "title": "Turn off Unsaved after reset",
+   "actions": [
+    "Unsaved"
+   ],
+   "evidence": "Every card returns to its Default value and the form's Unsaved flag turns false."
+  },
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "Chain NewForm for new items",
+   "actions": [
+    "ResetForm",
+    "NewForm"
+   ],
+   "evidence": "Chain NewForm after ResetForm to stay on a blank new-item form."
+  }
+ ],
+ "punchline": [
+  "Saved values restored",
+  "Blank new form stays open"
+ ]
+}

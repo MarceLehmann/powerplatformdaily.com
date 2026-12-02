@@ -736,5 +736,16 @@
     "gif": false,
     "reason": "This is a product update summary with feature changes and an example, not a concrete 3 to 5 stage procedure stated in order.",
     "at": "2026-12-01"
+  },
+  "c2d646d2e7ca3123919a02e9": {
+    "gif": true,
+    "reason": "The post describes a concrete four stage form reset flow using Cancel, ResetForm, Unsaved, and NewForm after reset.",
+    "at": "2026-12-02",
+    "evidence": [
+      "Add ResetForm to the Cancel button's OnSelect",
+      "Run ResetForm(FormName) from a behavior property such as OnSelect. Every card returns to its Default value",
+      "Every card returns to its Default value and the form's Unsaved flag turns false.",
+      "Chain NewForm after ResetForm to stay on a blank new-item form."
+    ]
   }
 }

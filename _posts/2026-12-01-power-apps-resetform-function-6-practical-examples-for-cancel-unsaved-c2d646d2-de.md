@@ -41,6 +41,12 @@ faq:
   answer: Dieser Fehler erscheint, wenn Sie Reset auf ein Steuerelement im Formular
     von aussen aufrufen. Nutzen Sie ResetForm für das ganze Formular oder platzieren
     Sie Reset innerhalb der Formularvorlage.
+animation:
+  video: /assets/img/animations/c2d646d2e7ca3123919a02e9-de.mp4
+  poster: /assets/img/animations/c2d646d2e7ca3123919a02e9-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power Apps-Formularablauf zeigt, wie Abbrechen ResetForm ausloest, Felder auf gespeicherte Werte zurueckkehren, Unsaved false wird und NewForm angehaengt wird, um auf einem leeren neuen Formular zu bleiben."
 ---
 
 ## TL;DR

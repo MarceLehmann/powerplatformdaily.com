@@ -38,6 +38,12 @@ faq:
     within the same form?
   answer: That error appears when Reset is called on a control inside a form from
     outside it. Use ResetForm for the whole form or place Reset inside the form template.
+animation:
+  video: /assets/img/animations/c2d646d2e7ca3123919a02e9-en.mp4
+  poster: /assets/img/animations/c2d646d2e7ca3123919a02e9-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Apps form flow shows Cancel triggering ResetForm, fields returning to saved values, Unsaved turning false, and NewForm being chained to stay on a blank new item form."
 ---
 
 ## TL;DR

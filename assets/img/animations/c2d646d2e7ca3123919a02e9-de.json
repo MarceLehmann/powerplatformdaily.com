@@ -1,0 +1,49 @@
+{
+ "title": "Power Apps-Formular sicher resetten",
+ "subtitle": "Nutzen Sie Abbrechen, ResetForm, Unsaved und NewForm in der richtigen Reihenfolge.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Abbrechen im Formular klicken",
+   "actions": [
+    "Abbrechen-Button",
+    "OnSelect"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Felder auf gespeicherte Werte",
+   "actions": [
+    "ResetForm(FormName)",
+    "Standardwert"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "key",
+   "productLabel": "Power Apps",
+   "title": "Unsaved nach Reset ausschalten",
+   "actions": [
+    "Unsaved"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "NewForm fuer neue Elemente",
+   "actions": [
+    "ResetForm",
+    "NewForm"
+   ]
+  }
+ ],
+ "punchline": [
+  "Gespeicherte Werte wiederher",
+  "Leeres neues Formular bleibt"
+ ]
+}
