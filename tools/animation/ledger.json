@@ -762,5 +762,10 @@
       "choose Knowledge base",
       "then start empty, import Markdown, Confluence or classic wiki content, or let Copilot create a structure."
     ]
+  },
+  "607847df7767a79d28fd054a": {
+    "gif": false,
+    "reason": "The post is a comparison of features and limits without a concrete 3 to 5 stage procedure or ordered path.",
+    "at": "2026-12-03"
   }
 }
