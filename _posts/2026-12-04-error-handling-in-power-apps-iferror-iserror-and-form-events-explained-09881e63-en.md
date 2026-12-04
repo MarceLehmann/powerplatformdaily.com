@@ -38,6 +38,12 @@ faq:
   answer: No, the source states Power Fx has no transactions, so makers must clean
     up earlier writes themselves, for example using LastSubmit to find records to
     delete.
+animation:
+  video: /assets/img/animations/09881e63223da21514ca8a3e-en.mp4
+  poster: /assets/img/animations/09881e63223da21514ca8a3e-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step sequence shows Power Apps error handling: wrap Patch or connector calls, submit a form, run OnSuccess or OnFailure, then use stored results or LastSubmit to clean up failed writes."
 ---
 
 ## TL;DR

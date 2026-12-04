@@ -1,0 +1,53 @@
+{
+ "title": "Fehlgeschlagene Writes behandeln",
+ "subtitle": "Aufrufe absichern, Formular senden, Ergebnis verzweigen und dann ohne Transaktionen bereinigen.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "bolt",
+   "productLabel": "Power Apps",
+   "title": "Write-Aufrufe fuer Fehler pruefen",
+   "actions": [
+    "IfError",
+    "IsError",
+    "Patch"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "Formular senden",
+   "actions": [
+    "SubmitForm",
+    "OnSuccess",
+    "OnFailure"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Ergebnisse fuer Folgeschritte sichern",
+   "actions": [
+    "Variablen",
+    "LastSubmit"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Bei Fehler einen Cleanup ausfuehren",
+   "actions": [
+    "Bereinigung",
+    "Loeschen",
+    "OnFailure"
+   ]
+  }
+ ],
+ "punchline": [
+  "Inkonsistente Daten meiden",
+  "Fehlgeschlagene bereinigen"
+ ]
+}

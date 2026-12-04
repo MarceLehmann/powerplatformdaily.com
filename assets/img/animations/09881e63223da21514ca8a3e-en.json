@@ -1,0 +1,57 @@
+{
+ "title": "Handle failed writes in Power Apps",
+ "subtitle": "Wrap calls, submit the form, branch on result, then clean up without transactions.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "bolt",
+   "productLabel": "Power Apps",
+   "title": "Wrap write calls for error checks",
+   "actions": [
+    "IfError",
+    "IsError",
+    "Patch"
+   ],
+   "evidence": "handle errors with IfError, IsError and IsBlankOrError, wrap Patch and connector calls"
+  },
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "Submit the form",
+   "actions": [
+    "SubmitForm",
+    "OnSuccess",
+    "OnFailure"
+   ],
+   "evidence": "They fire after SubmitForm: OnSuccess runs follow-up actions when the submit succeeds"
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Store results for follow up",
+   "actions": [
+    "variables",
+    "LastSubmit"
+   ],
+   "evidence": "he recommends sequencing writes, storing results in variables, using LastSubmit to find records"
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Clean up when a step fails",
+   "actions": [
+    "cleanup",
+    "delete",
+    "OnFailure"
+   ],
+   "evidence": "makers must clean up earlier writes themselves, for example using LastSubmit to find records to delete."
+  }
+ ],
+ "punchline": [
+  "Avoid inconsistent data",
+  "Clean up failed writes"
+ ]
+}

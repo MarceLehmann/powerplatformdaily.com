@@ -767,5 +767,16 @@
     "gif": false,
     "reason": "The post is a comparison of features and limits without a concrete 3 to 5 stage procedure or ordered path.",
     "at": "2026-12-03"
+  },
+  "09881e63223da21514ca8a3e": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage error handling sequence for writes in Power Apps: wrap calls, submit, branch on result, then clean up.",
+    "at": "2026-12-04",
+    "evidence": [
+      "handle errors with IfError, IsError and IsBlankOrError, wrap Patch and connector calls",
+      "They fire after SubmitForm: OnSuccess runs follow-up actions when the submit succeeds",
+      "he recommends sequencing writes, storing results in variables, using LastSubmit to find records",
+      "makers must clean up earlier writes themselves, for example using LastSubmit to find records to delete."
+    ]
   }
 }

@@ -38,6 +38,12 @@ faq:
   answer: Nein, Power Fx kennt keine Transaktionen, daher müssen Maker bereits geschriebene
     Daten selbst bereinigen, zum Beispiel über LastSubmit den Datensatz finden und
     löschen.
+animation:
+  video: /assets/img/animations/09881e63223da21514ca8a3e-de.mp4
+  poster: /assets/img/animations/09881e63223da21514ca8a3e-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit vier Schritten zeigt die Fehlerbehandlung in Power Apps: Patch oder Connector-Aufrufe absichern, ein Formular senden, OnSuccess oder OnFailure ausfuehren und dann mit gespeicherten Ergebnissen oder LastSubmit bereinigen."
 ---
 
 ## TL;DR
