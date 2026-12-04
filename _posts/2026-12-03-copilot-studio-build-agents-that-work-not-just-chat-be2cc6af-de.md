@@ -44,6 +44,12 @@ faq:
   answer: Laut Quelle ist der Chat in der Microsoft 365 Copilot Lizenz enthalten,
     während delegierte Aufgaben in Cowork Copilot Credits verbrauchen; daher genau
     überlegen, was delegiert wird.
+animation:
+  video: /assets/img/animations/be2cc6af6802d0c853157b64-de.mp4
+  poster: /assets/img/animations/be2cc6af6802d0c853157b64-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit vier Schritten zeigt einen Workflow mit dem Trigger \"When an agent calls the workflow\", eine Genehmigung im benoetigten Zweig, den Abschluss mit \"Respond to the agent\" und die Verbindung unter Tools."
 ---
 
 ## TL;DR

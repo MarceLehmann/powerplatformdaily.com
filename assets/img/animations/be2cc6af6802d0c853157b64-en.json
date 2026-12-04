@@ -1,0 +1,49 @@
+{
+ "title": "Add approval workflow to an agent",
+ "subtitle": "Build the workflow, add approval logic, return a result and connect it under Tools.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Start with the agent trigger",
+   "actions": [
+    "agent workflow trigger"
+   ],
+   "evidence": "Use the When an agent calls the workflow trigger"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Add approval in the needed branch",
+   "actions": [
+    "approval"
+   ],
+   "evidence": "put the approval in the branch that needs it"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Return a result from each branch",
+   "actions": [
+    "Respond to the agent"
+   ],
+   "evidence": "close each branch with Respond to the agent"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Connect the workflow as a tool",
+   "actions": [
+    "Tools"
+   ],
+   "evidence": "and connect it under Tools."
+  }
+ ],
+ "punchline": [
+  "Closes the process"
+ ]
+}

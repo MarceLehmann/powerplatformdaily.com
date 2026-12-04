@@ -1,0 +1,45 @@
+{
+ "title": "Genehmigungsworkflow zum Agenten",
+ "subtitle": "Workflow bauen, Genehmigung einfuegen, Ergebnis zurueckgeben und unter Tools verbinden.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Mit dem Agent Trigger starten",
+   "actions": [
+    "Agent Workflow Trigger"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Genehmigung im Zweig einfuegen",
+   "actions": [
+    "Genehmigung"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Ergebnis aus jedem Zweig senden",
+   "actions": [
+    "\"Respond to the agent\""
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Workflow als Tool verbinden",
+   "actions": [
+    "Tools"
+   ]
+  }
+ ],
+ "punchline": [
+  "Schliesst den Prozess ab"
+ ]
+}

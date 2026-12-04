@@ -778,5 +778,16 @@
       "he recommends sequencing writes, storing results in variables, using LastSubmit to find records",
       "makers must clean up earlier writes themselves, for example using LastSubmit to find records to delete."
     ]
+  },
+  "be2cc6af6802d0c853157b64": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage setup path for adding an approval workflow as a tool to a Copilot Studio agent.",
+    "at": "2026-12-04",
+    "evidence": [
+      "Use the When an agent calls the workflow trigger",
+      "put the approval in the branch that needs it",
+      "close each branch with Respond to the agent",
+      "and connect it under Tools."
+    ]
   }
 }

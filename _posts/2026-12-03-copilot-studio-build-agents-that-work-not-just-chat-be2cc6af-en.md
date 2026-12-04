@@ -43,6 +43,12 @@ faq:
     365 Copilot licence?
   answer: Per the source, chat is included in the Microsoft 365 Copilot licence, while
     tasks you delegate to Cowork consume Copilot Credits, so watch what you delegate.
+animation:
+  video: /assets/img/animations/be2cc6af6802d0c853157b64-en.mp4
+  poster: /assets/img/animations/be2cc6af6802d0c853157b64-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step flow shows creating a workflow with the When an agent calls the workflow trigger, adding approval in the needed branch, closing branches with Respond to the agent, and connecting the workflow under Tools."
 ---
 
 ## TL;DR
