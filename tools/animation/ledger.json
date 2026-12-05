@@ -800,5 +800,10 @@
       "confirm and leave the tab open",
       "the finish message is then pasted into Apps in Copilot Studio and you test the result."
     ]
+  },
+  "0fd3d40a362f8b192256cb95": {
+    "gif": false,
+    "reason": "This is mainly a pricing and preview update, and the brief setup mention does not provide a complete concrete 3 to 5 stage sequence in the post text.",
+    "at": "2026-12-05"
   }
 }
