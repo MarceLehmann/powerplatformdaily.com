@@ -42,6 +42,12 @@ faq:
   answer: Copilot Cowork braucht eine Microsoft 365 Copilot Lizenz und muss in der
     Organisation aktiviert sein; der Neubau in Copilot Studio oder Cowork verbraucht
     Copilot Credits.
+animation:
+  video: /assets/img/animations/7763022f5a9a74ede0f8d3fa-de.mp4
+  poster: /assets/img/animations/7763022f5a9a74ede0f8d3fa-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit vier Schritten zeigt das Oeffnen der App in Vibe, das Auswaehlen von Migrate app, das Bestaetigen mit offenem Tab und danach das Einfuegen der Abschlussmeldung in Apps in Copilot Studio sowie den Test."
 ---
 
 ## TL;DR

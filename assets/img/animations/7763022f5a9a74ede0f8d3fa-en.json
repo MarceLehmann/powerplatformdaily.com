@@ -1,0 +1,52 @@
+{
+ "title": "Migrate a Vibe app",
+ "subtitle": "Move the app from Power Apps Vibe into Copilot Studio before the deadline.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "play",
+   "productLabel": "Power Apps",
+   "title": "Open the app in Vibe",
+   "actions": [
+    "Open app in Vibe"
+   ],
+   "evidence": "You open the app in Vibe"
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Select Migrate app",
+   "actions": [
+    "Migrate app"
+   ],
+   "evidence": "select Migrate app"
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Confirm and keep the tab open",
+   "actions": [
+    "Confirm"
+   ],
+   "evidence": "confirm and leave the tab open"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Paste into Apps and test",
+   "actions": [
+    "Apps",
+    "Paste finish message",
+    "Test"
+   ],
+   "evidence": "the finish message is then pasted into Apps in Copilot Studio and you test the result."
+  }
+ ],
+ "punchline": [
+  "Migration ends Dec 31",
+  "Access ends Jan 1"
+ ]
+}

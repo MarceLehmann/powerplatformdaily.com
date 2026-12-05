@@ -44,6 +44,12 @@ faq:
   answer: Copilot Cowork requires a Microsoft 365 Copilot licence and enablement in
     your organisation, and rebuilding in Copilot Studio or Cowork consumes Copilot
     Credits.
+animation:
+  video: /assets/img/animations/7763022f5a9a74ede0f8d3fa-en.mp4
+  poster: /assets/img/animations/7763022f5a9a74ede0f8d3fa-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step sequence shows opening the app in Vibe, selecting Migrate app, confirming and keeping the tab open, then pasting the finish message into Apps in Copilot Studio and testing."
 ---
 
 ## TL;DR

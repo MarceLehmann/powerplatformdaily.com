@@ -1,0 +1,48 @@
+{
+ "title": "Vibe App migrieren",
+ "subtitle": "Verschieben Sie die App vor dem Stichtag von Power Apps Vibe nach Copilot Studio.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "play",
+   "productLabel": "Power Apps",
+   "title": "App in Vibe oeffnen",
+   "actions": [
+    "App in Vibe oeffnen"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Migrate app auswaehlen",
+   "actions": [
+    "Migrate app"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Bestaetigen und Tab offen lassen",
+   "actions": [
+    "Bestaetigen"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "In Apps einfuegen und testen",
+   "actions": [
+    "Apps",
+    "Abschlussmeldung einfuegen",
+    "Testen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Migration endet 31.12.",
+  "Zugriff endet 1.1."
+ ]
+}

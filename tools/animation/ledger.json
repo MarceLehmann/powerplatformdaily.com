@@ -789,5 +789,16 @@
       "close each branch with Respond to the agent",
       "and connect it under Tools."
     ]
+  },
+  "7763022f5a9a74ede0f8d3fa": {
+    "gif": true,
+    "reason": "The post gives a concrete migration sequence with four named stages from Vibe to Copilot Studio.",
+    "at": "2026-12-05",
+    "evidence": [
+      "You open the app in Vibe",
+      "select Migrate app",
+      "confirm and leave the tab open",
+      "the finish message is then pasted into Apps in Copilot Studio and you test the result."
+    ]
   }
 }
