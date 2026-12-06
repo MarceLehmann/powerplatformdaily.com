@@ -805,5 +805,16 @@
     "gif": false,
     "reason": "This is mainly a pricing and preview update, and the brief setup mention does not provide a complete concrete 3 to 5 stage sequence in the post text.",
     "at": "2026-12-05"
+  },
+  "376c0989bda9c8b7e62c3846": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage trigger flow from event ingestion to reorder execution.",
+    "at": "2026-12-06",
+    "evidence": [
+      "a simulated coffee chain sends order, telemetry and inventory events into a Fabric Eventstream;",
+      "A Fabric Activator rule on Stock Item fires when stock falls under 20",
+      "starts a pipeline, which calls a Logic App over HTTP",
+      "calls a Logic App over HTTP to trigger stock reorder in the ERP."
+    ]
   }
 }

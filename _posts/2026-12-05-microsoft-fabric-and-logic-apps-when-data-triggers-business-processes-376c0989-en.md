@@ -38,6 +38,12 @@ faq:
 - question: What happens when a Fabric pipeline call to Logic Apps fails?
   answer: Run history shows whether the trigger or the HTTP call failed; after fixing
     the cause, the Rerun option starts the run again.
+animation:
+  video: /assets/img/animations/376c0989bda9c8b7e62c3846-en.mp4
+  poster: /assets/img/animations/376c0989bda9c8b7e62c3846-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Inventory events enter a Fabric Eventstream, an Activator rule on Stock Item detects stock under 20, a Fabric pipeline starts, and an HTTP call triggers a Logic App reorder process."
 ---
 
 ## TL;DR

@@ -1,0 +1,52 @@
+{
+ "title": "Niedriger Bestand startet Ablauf",
+ "subtitle": "Fabric erkennt knappen Bestand, startet eine Pipeline und ruft Logic Apps per HTTP auf.",
+ "steps": [
+  {
+   "product": "fabric",
+   "icon": "table",
+   "productLabel": "Fabric",
+   "title": "Inventar in Eventstream senden",
+   "actions": [
+    "Eventstream",
+    "Event Store",
+    "Eventhouse"
+   ]
+  },
+  {
+   "product": "fabric",
+   "icon": "bell",
+   "productLabel": "Fabric",
+   "title": "Activator ueberwacht Stock Item",
+   "actions": [
+    "Activator-Regel",
+    "Stock Item",
+    "unter 20"
+   ]
+  },
+  {
+   "product": "fabric",
+   "icon": "play",
+   "productLabel": "Fabric",
+   "title": "Fabric-Pipeline starten",
+   "actions": [
+    "startet eine Pipeline"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Logic Apps",
+   "title": "Logic App zur Nachbestellung rufen",
+   "actions": [
+    "HTTP",
+    "Nachbestellung ausloesen",
+    "ERP"
+   ]
+  }
+ ],
+ "punchline": [
+  "Nachbestellung laeuft",
+  "von selbst"
+ ]
+}

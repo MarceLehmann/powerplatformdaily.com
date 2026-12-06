@@ -38,6 +38,12 @@ faq:
 - question: Was tun, wenn ein Fabric-Pipeline-Aufruf der Logic App fehlschlägt?
   answer: Die Run History zeigt, ob Trigger oder HTTP-Aufruf scheiterte; nach der
     Korrektur startet die Rerun-Funktion den Lauf erneut.
+animation:
+  video: /assets/img/animations/376c0989bda9c8b7e62c3846-de.mp4
+  poster: /assets/img/animations/376c0989bda9c8b7e62c3846-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Inventarereignisse gehen in einen Fabric-Eventstream, eine Activator-Regel auf Stock Item erkennt Bestand unter 20, eine Fabric-Pipeline startet, und ein HTTP-Aufruf startet die Logic App zur Nachbestellung."
 ---
 
 ## TL;DR

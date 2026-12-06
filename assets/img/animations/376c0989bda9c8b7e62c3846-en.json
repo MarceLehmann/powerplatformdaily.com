@@ -1,0 +1,55 @@
+{
+ "title": "Low stock triggers reorder flow",
+ "subtitle": "Fabric detects low stock, starts a pipeline and calls Logic Apps over HTTP.",
+ "steps": [
+  {
+   "product": "fabric",
+   "icon": "table",
+   "productLabel": "Fabric",
+   "title": "Send inventory into Eventstream",
+   "actions": [
+    "Eventstream",
+    "Event Store",
+    "Eventhouse"
+   ],
+   "evidence": "a simulated coffee chain sends order, telemetry and inventory events into a Fabric Eventstream;"
+  },
+  {
+   "product": "fabric",
+   "icon": "bell",
+   "productLabel": "Fabric",
+   "title": "Activator watches Stock Item",
+   "actions": [
+    "Activator rule",
+    "Stock Item",
+    "under 20"
+   ],
+   "evidence": "A Fabric Activator rule on Stock Item fires when stock falls under 20"
+  },
+  {
+   "product": "fabric",
+   "icon": "play",
+   "productLabel": "Fabric",
+   "title": "Start the Fabric pipeline",
+   "actions": [
+    "starts a pipeline"
+   ],
+   "evidence": "starts a pipeline, which calls a Logic App over HTTP"
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Logic Apps",
+   "title": "Call Logic App to reorder",
+   "actions": [
+    "HTTP",
+    "trigger stock reorder",
+    "ERP"
+   ],
+   "evidence": "calls a Logic App over HTTP to trigger stock reorder in the ERP."
+  }
+ ],
+ "punchline": [
+  "Reorder runs on its own"
+ ]
+}
