@@ -816,5 +816,10 @@
       "starts a pipeline, which calls a Logic App over HTTP",
       "calls a Logic App over HTTP to trigger stock reorder in the ERP."
     ]
+  },
+  "ab6d211dd9e7053d501261eb": {
+    "gif": false,
+    "reason": "This post is a comparison and recommendation between RSS and a REST API, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-06"
   }
 }
