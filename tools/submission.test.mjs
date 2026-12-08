@@ -102,3 +102,61 @@ test('signed intake callback requires explicit direct mode and valid callback sh
     assert.equal(browser(accepted, invalid, {}, true).button.disabled, true);
   }
 });
+
+function turnstilePage(fetch, { siteKey = '0x4AAAAAAGtestsitekey', widget = true } = {}) {
+  const listeners = {};
+  const button = { disabled: true };
+  const box = { widget: true };
+  const status = { textContent: '' };
+  const calls = { render: 0, reset: 0, options: null };
+  const turnstile = { render: (el, options) => { calls.render++; calls.options = options; return 'w1'; }, reset: () => { calls.reset++; } };
+  const form = {
+    querySelector: selector => (selector === '[data-turnstile-widget]' ? (widget ? box : null) : button),
+    getAttribute: name => ({ action: 'https://intake.example.org/submit', 'data-direct-webhook': 'false', 'data-turnstile-sitekey': siteKey })[name] ?? null,
+    addEventListener: (name, callback) => { listeners[name] = callback; }, reportValidity: () => true,
+    setAttribute() {}, removeAttribute() {}, reset() {},
+  };
+  let clockCalls = 0;
+  vm.runInNewContext(source, {
+    window: { turnstile }, document: { querySelector: selector => selector === '[data-submission-form]' ? form : status },
+    URL, AbortController, setTimeout, clearTimeout, fetch, Date: { now: () => (clockCalls++ === 0 ? 0 : 5000) },
+    FormData: class { get(name) { return ({ content_url: 'https://powerplatformtip.com/feed.xml' })[name] ?? null; } },
+  });
+  return { status, calls, submit: () => listeners.submit({ preventDefault() {} }), solve: token => calls.options.callback(token), expire: () => calls.options['expired-callback']() };
+}
+
+test('turnstile: without a solved check nothing is sent', async () => {
+  let sent = 0;
+  const page = turnstilePage(async () => { sent++; return accepted(); });
+  assert.equal(page.calls.render, 1);
+  assert.equal(page.calls.options.sitekey, '0x4AAAAAAGtestsitekey');
+  await page.submit();
+  assert.equal(sent, 0);
+  assert.match(page.status.textContent, /security check/);
+  page.solve('tok-1');
+  page.expire();
+  await page.submit();
+  assert.equal(sent, 0);
+});
+
+test('turnstile: token is sent once and the widget is reset after every attempt', async () => {
+  const bodies = [];
+  const page = turnstilePage(async (url, options) => { bodies.push(JSON.parse(options.body)); return { ok: false, status: 400, json: async () => ({ accepted: false, error: 'turnstile_invalid' }) }; });
+  page.solve('tok-1');
+  await page.submit();
+  assert.equal(bodies[0].turnstile, 'tok-1');
+  assert.equal(page.calls.reset, 1);
+  assert.match(page.status.textContent, /security check has expired/);
+  await page.submit();
+  assert.equal(bodies.length, 1);
+});
+
+test('turnstile: invalid or missing site key keeps the previous form', async () => {
+  for (const siteKey of ['', 'false', 'not-a-key']) {
+    let body;
+    const page = turnstilePage(async (url, options) => { body = JSON.parse(options.body); return accepted(); }, { siteKey });
+    assert.equal(page.calls.render, 0);
+    await page.submit();
+    assert.equal(body.turnstile, undefined);
+  }
+});

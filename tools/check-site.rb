@@ -108,6 +108,10 @@ end
 raise 'False submission confirmation' if submit.text.include?('Your suggestion has been received')
 raise 'Missing JSON submission handler' unless submit.at_css('script[src="/assets/js/submission.js"][defer]')
 raise 'Missing submission honeypot' unless submit.at_css('input[name="website"][tabindex="-1"]')
+turnstile_key = submit.at_css('form')['data-turnstile-sitekey'].to_s
+raise 'Invalid Turnstile site key' unless GovernanceSubmission.turnstile_sitekey?(turnstile_key)
+raise 'Turnstile widget missing' if !turnstile_key.empty? && !submit.at_css('form [data-turnstile-widget]')
+raise 'Turnstile widget without site key' if turnstile_key.empty? && submit.at_css('[data-turnstile-widget]')
 ['', 'https://intake.example.org/submissions'].each do |endpoint|
   raise 'Public proxy rejected' unless GovernanceSubmission.public_endpoint?(endpoint)
 end
