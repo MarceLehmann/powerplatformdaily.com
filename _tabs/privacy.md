@@ -10,7 +10,7 @@ sitemap:
   changefreq: yearly
 ---
 
-**Last Updated:** December 1, 2026
+**Last Updated:** December 8, 2026
 
 ## Introduction
 
@@ -27,7 +27,7 @@ The controller for the processing described here is Marcel Lehmann, sole proprie
 ### Automatically Collected Information
 We count page views with [GoatCounter](https://www.goatcounter.com), a privacy-friendly analytics service. GoatCounter does not set cookies, does not store your IP address or the full User-Agent header of your browser on disk, and does not track you across websites.
 
-For each page view, GoatCounter receives the page address, the referring page, the User-Agent header, the screen width, the browser language and your IP address (needed for any network connection). It only stores aggregate counts per day or hour:
+For each page view, GoatCounter receives the page address, the referring page, the User-Agent header, the screen width, the browser language and your IP address (needed for any network connection). If you arrive through a link with a campaign tag, GoatCounter also receives the values of `utm_source`, `utm_medium` and `utm_campaign` (letters, digits, dot, underscore and hyphen only, at most 40 characters; a value containing an @ is dropped). We send nothing else from the part of the address after the question mark. It only stores aggregate counts per day or hour:
 - **Page path and referring website or search engine**
 - **Browser and operating system** (name and version only, e.g. "Firefox 139", "Windows 11")
 - **Country** (derived from the IP address; the IP address itself is never written to disk)
