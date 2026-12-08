@@ -5,6 +5,9 @@
 // Local change 2026-11-28: no query string or fragment is sent (neither q, path, referrer nor URLs in the
 // title). Pages listed in NOT_COUNTED are not counted, neither as current page nor as counted path, and are
 // left out as referrer. This file is identical on all of our sites.
+// Local change 2026-11-30: the harmless campaign parameters utm_source, utm_medium and utm_campaign are sent
+// again as q (GoatCounter shows them as campaign). Values are limited to a-z, 0-9, . _ - and 40 characters;
+// every other parameter stays in the browser. Pages in NOT_COUNTED send nothing at all.
 ;(function() {
 	'use strict';
 
@@ -55,7 +58,24 @@
 		if (data.r === null || is_not_counted(data.r))
 			data.r = ''
 		data.t = clean_title(data.t)
+		data.q = data.p === null ? '' : campaign_query()
 		return data
+	}
+
+	// Only these query parameters may leave the browser, and only with harmless values.
+	var CAMPAIGN_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign']
+	var campaign_query = function() {
+		var out = [], s = (location.search || '').substr(1).split('&')
+		for (var i = 0; i < s.length; i++) {
+			var kv = s[i].split('='), v
+			if (CAMPAIGN_PARAMS.indexOf(kv[0]) === -1) continue
+			try         { v = decodeURIComponent((kv[1] || '').replace(/\+/g, ' ')) }
+			catch (err) { continue }
+			if (v.indexOf('@') > -1) continue  // Never send anything that looks like an e-mail address.
+			v = v.toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 40)
+			if (v) out.push(kv[0] + '=' + v)
+		}
+		return out.length ? '?' + out.join('&') : ''
 	}
 
 	// Query strings and fragments can carry personal keys (e.g. ?id=...&t=...); never send them.
