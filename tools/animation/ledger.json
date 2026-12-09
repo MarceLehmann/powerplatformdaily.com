@@ -826,5 +826,10 @@
     "gif": false,
     "reason": "The post is explanatory and lists design considerations and FAQs, but it does not state one concrete 3 to 5 stage procedure without adding or guessing steps.",
     "at": "2026-12-08"
+  },
+  "10feaa380f61f693b7e65ac8": {
+    "gif": false,
+    "reason": "The post is a comparison and best-practice guide without one concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-09"
   }
 }
