@@ -81,6 +81,13 @@ We use the following third-party services:
 - **Legal basis**: legitimate interest in receiving and checking suggestions (Art. 6(1)(f) GDPR); consent for the optional publication of your name and profile (Art. 6(1)(a) GDPR)
 - Microsoft's [Privacy Statement](https://privacy.microsoft.com/privacystatement) applies
 
+### Cloudflare Turnstile (spam protection for the submission form)
+- **Provider**: Cloudflare, Inc., USA
+- **Purpose**: tell people from automated spam before a suggestion is accepted; used only on the [submission form](/submit/) once it is switched on
+- **Data**: when you open the form, your browser loads Turnstile from `challenges.cloudflare.com`. Cloudflare processes technical signals such as IP address, browser details and the originating page. When you submit, our submission service sends only the short-lived check token to Cloudflare for validation, not your suggestion, name or LinkedIn profile
+- **Legal basis**: legitimate interest in protecting the form against spam (Art. 6(1)(f) GDPR). For transfers to the USA see [Transfers abroad](#transfers-abroad)
+- Cloudflare's [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) applies
+
 ### MCP server for AI assistants
 We run a Model Context Protocol (MCP) server so that AI assistants can search and read the published entries: `https://func-mcp-kmupower.azurewebsites.net/daily/mcp` (no sign-in). Its only writing function is `submit_news`, which passes a suggestion to the submission service described above.
 - **Provider**: Microsoft (Azure Functions, region Switzerland North), as our processor

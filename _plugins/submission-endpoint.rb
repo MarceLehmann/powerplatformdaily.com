@@ -16,6 +16,10 @@ module GovernanceSubmission
   rescue URI::InvalidURIError
     false
   end
+
+  def self.turnstile_sitekey?(sitekey)
+    sitekey.empty? || sitekey.match?(/\A0x[0-9A-Za-z_-]{10,64}\z/)
+  end
 end
 
 Jekyll::Hooks.register :site, :post_read do |site|
@@ -25,4 +29,11 @@ Jekyll::Hooks.register :site, :post_read do |site|
     raise 'Invalid submission endpoint. Signed Power Automate callbacks require explicit direct_webhook approval.'
   end
   settings['endpoint'] = endpoint
+  # Cloudflare Turnstile (Widget «KMUpower Formulare»). Site Key ist oeffentlich und kommt nur aus der Build-Variable
+  # TURNSTILE_SITEKEY (GitHub-Repo-Variable). Leer = kein Widget, Formular wie bisher.
+  sitekey = ENV.fetch('TURNSTILE_SITEKEY', settings['turnstile_sitekey'].to_s).to_s.strip
+  unless GovernanceSubmission.turnstile_sitekey?(sitekey)
+    raise 'Invalid TURNSTILE_SITEKEY. Expected an empty value or a public Cloudflare site key (0x...).'
+  end
+  settings['turnstile_sitekey'] = sitekey
 end
