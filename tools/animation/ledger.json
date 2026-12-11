@@ -831,5 +831,16 @@
     "gif": false,
     "reason": "The post is a comparison and best-practice guide without one concrete 3 to 5 stage procedure stated in order.",
     "at": "2026-12-09"
+  },
+  "099514e07911b8548d36b44f": {
+    "gif": true,
+    "reason": "The post gives a concrete backup and restore sequence with manual follow-up stages.",
+    "at": "2026-12-11",
+    "evidence": [
+      "check whether your developer environment is unmanaged",
+      "Free dv-backup and dv-restore skills use GitHub Copilot CLI to copy a Dataverse developer environment to a private GitHub repo",
+      "restore it to a sandbox",
+      "Bind connection references and turn flows on, re-run user creation and the data step, assign security roles"
+    ]
   }
 }

@@ -1,0 +1,56 @@
+{
+ "title": "Back up and restore Dataverse dev",
+ "subtitle": "Check the environment, back it up to GitHub, restore to a sandbox, then finish manual tasks.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "search",
+   "productLabel": "Power Apps",
+   "title": "Check the developer environment",
+   "actions": [
+    "unmanaged",
+    "Managed Environments"
+   ],
+   "evidence": "check whether your developer environment is unmanaged"
+  },
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub Copilot CLI",
+   "title": "Back up to a private GitHub repo",
+   "actions": [
+    "dv-backup",
+    "GitHub Copilot CLI",
+    "private GitHub repo"
+   ],
+   "evidence": "Free dv-backup and dv-restore skills use GitHub Copilot CLI to copy a Dataverse developer environment to a private GitHub repo"
+  },
+  {
+   "product": "dataverse",
+   "icon": "arrow",
+   "productLabel": "Dataverse",
+   "title": "Restore it to a sandbox",
+   "actions": [
+    "dv-restore",
+    "sandbox"
+   ],
+   "evidence": "restore it to a sandbox"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "gear",
+   "productLabel": "Power Automate",
+   "title": "Complete manual restore tasks",
+   "actions": [
+    "Bind connection references",
+    "turn flows on",
+    "assign security roles"
+   ],
+   "evidence": "Bind connection references and turn flows on, re-run user creation and the data step, assign security roles"
+  }
+ ],
+ "punchline": [
+  "Back up before Dec 15, 2026",
+  "Test restore first"
+ ]
+}

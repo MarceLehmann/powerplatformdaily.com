@@ -1,0 +1,52 @@
+{
+ "title": "Dataverse-Dev sichern und wiederher",
+ "subtitle": "Umgebung pruefen, in GitHub sichern, in Sandbox wiederherstellen und manuelle Schritte abschliessen.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "search",
+   "productLabel": "Power Apps",
+   "title": "Developer-Umgebung pruefen",
+   "actions": [
+    "unmanaged",
+    "Managed Environments"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub Copilot CLI",
+   "title": "In privates GitHub-Repo sichern",
+   "actions": [
+    "dv-backup",
+    "GitHub Copilot CLI",
+    "privates GitHub-Repo"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "arrow",
+   "productLabel": "Dataverse",
+   "title": "In eine Sandbox wiederherstellen",
+   "actions": [
+    "dv-restore",
+    "Sandbox"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "gear",
+   "productLabel": "Power Automate",
+   "title": "Manuelle Schritte abschliessen",
+   "actions": [
+    "Verbindungsreferenzen binden",
+    "Flows einschalten",
+    "Sicherheitsrollen zuweisen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Vor dem 15.12.2026 sichern",
+  "Test-Restore zuerst"
+ ]
+}

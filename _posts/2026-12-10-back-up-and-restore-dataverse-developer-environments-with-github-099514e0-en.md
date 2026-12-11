@@ -40,6 +40,12 @@ faq:
   answer: Bind connection references and turn flows on, re-run user creation and the
     data step, assign security roles, and activate the Power Pages site with its URLs
     and settings.
+animation:
+  video: /assets/img/animations/099514e07911b8548d36b44f-en.mp4
+  poster: /assets/img/animations/099514e07911b8548d36b44f-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows checking an unmanaged developer environment, backing it up with dv-backup to a private GitHub repo, restoring with dv-restore to a sandbox, then completing manual post-restore tasks."
 ---
 
 ## TL;DR

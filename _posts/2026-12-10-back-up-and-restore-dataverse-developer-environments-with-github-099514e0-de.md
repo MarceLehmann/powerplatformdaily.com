@@ -40,6 +40,12 @@ faq:
   answer: Verbindungsreferenzen binden und Flows einschalten, Benutzererstellung und
     Datenschritt erneut ausführen, Sicherheitsrollen zuweisen und die Power Pages-Seite
     aktivieren.
+animation:
+  video: /assets/img/animations/099514e07911b8548d36b44f-de.mp4
+  poster: /assets/img/animations/099514e07911b8548d36b44f-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt das Pruefen einer unmanaged Developer-Umgebung, das Sichern mit dv-backup in ein privates GitHub-Repo, das Wiederherstellen mit dv-restore in eine Sandbox und danach die manuellen Nacharbeiten."
 ---
 
 ## TL;DR
