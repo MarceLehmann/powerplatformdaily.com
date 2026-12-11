@@ -1,0 +1,64 @@
+{
+ "title": "Build a SharePoint approval flow",
+ "subtitle": "Trigger an approval, check the outcome, update the item, and notify the requester.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "New list item starts the flow",
+   "actions": [
+    "When an item is created"
+   ],
+   "evidence": "When an item is created trigger sends each new SharePoint list item"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Send approval to the manager",
+   "actions": [
+    "Start and wait",
+    "First to respond"
+   ],
+   "evidence": "Start and wait for an approval (First to respond) to the Manager column"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Check whether outcome is Approve",
+   "actions": [
+    "Condition",
+    "Outcome",
+    "Approve"
+   ],
+   "evidence": "a Condition on the Outcome writes Approved or Rejected plus comments back"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "Write result back to the list",
+   "actions": [
+    "Update item",
+    "Approved or Rejected",
+    "comments"
+   ],
+   "evidence": "writes Approved or Rejected plus comments back, and the requester gets an email."
+  },
+  {
+   "product": "outlook",
+   "icon": "mail",
+   "productLabel": "Outlook",
+   "title": "Email the requester",
+   "actions": [
+    "email"
+   ],
+   "evidence": "and the requester gets an email."
+  }
+ ],
+ "punchline": [
+  "Approval in about 46 sec"
+ ]
+}

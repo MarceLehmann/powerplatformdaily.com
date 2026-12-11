@@ -1,0 +1,59 @@
+{
+ "title": "SharePoint-Genehmigungsflow bauen",
+ "subtitle": "Genehmigung starten, Ergebnis pruefen, Element aktualisieren und Anforderer benachrichtigen.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "Neues Listenelement startet Flow",
+   "actions": [
+    "Wenn ein Element erstellt wird"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Genehmigung an Vorgesetzten senden",
+   "actions": [
+    "Auf Genehmigung warten",
+    "Erster Antwortender"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Pruefen, ob Ergebnis Approve ist",
+   "actions": [
+    "Bedingung",
+    "Ergebnis",
+    "Approve"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "Ergebnis in Liste zurueckschreiben",
+   "actions": [
+    "Update item",
+    "Approved or Rejected",
+    "Kommentare"
+   ]
+  },
+  {
+   "product": "outlook",
+   "icon": "mail",
+   "productLabel": "Outlook",
+   "title": "E-Mail an Anforderer senden",
+   "actions": [
+    "E-Mail"
+   ]
+  }
+ ],
+ "punchline": [
+  "Genehmigung in ca. 46 Sek."
+ ]
+}

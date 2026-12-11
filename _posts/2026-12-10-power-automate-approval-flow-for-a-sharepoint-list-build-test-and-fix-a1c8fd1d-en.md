@@ -41,6 +41,12 @@ faq:
     times out?
   answer: A cloud flow run can last 30 days including pending approvals; after that,
     the waiting approval step times out, so plan timeout handling for slow requests.
+animation:
+  video: /assets/img/animations/a1c8fd1d4f2d49a6aa6c19c4-en.mp4
+  poster: /assets/img/animations/a1c8fd1d4f2d49a6aa6c19c4-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A new SharePoint list item triggers a Power Automate approval, the outcome is checked, the item is updated as Approved or Rejected with comments, and the requester gets an email."
 ---
 
 ## TL;DR

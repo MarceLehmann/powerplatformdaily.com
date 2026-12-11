@@ -842,5 +842,17 @@
       "restore it to a sandbox",
       "Bind connection references and turn flows on, re-run user creation and the data step, assign security roles"
     ]
+  },
+  "a1c8fd1d4f2d49a6aa6c19c4": {
+    "gif": true,
+    "reason": "The post states a concrete four stage approval flow from trigger to approval, condition, list update and email.",
+    "at": "2026-12-11",
+    "evidence": [
+      "When an item is created trigger sends each new SharePoint list item",
+      "Start and wait for an approval (First to respond) to the Manager column",
+      "a Condition on the Outcome writes Approved or Rejected plus comments back",
+      "writes Approved or Rejected plus comments back, and the requester gets an email.",
+      "and the requester gets an email."
+    ]
   }
 }

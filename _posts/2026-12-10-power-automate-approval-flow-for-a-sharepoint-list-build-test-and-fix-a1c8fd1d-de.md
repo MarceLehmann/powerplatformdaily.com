@@ -43,6 +43,12 @@ faq:
     sie abläuft?
   answer: Ein Flowlauf kann inklusive ausstehender Genehmigungen 30 Tage laufen, danach
     löst der wartende Genehmigungsschritt eine Zeitüberschreitung aus.
+animation:
+  video: /assets/img/animations/a1c8fd1d4f2d49a6aa6c19c4-de.mp4
+  poster: /assets/img/animations/a1c8fd1d4f2d49a6aa6c19c4-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein neues SharePoint-Listenelement startet in Power Automate eine Genehmigung, das Ergebnis wird geprueft, das Element mit Kommentar als Approved oder Rejected aktualisiert, und der Anforderer erhaelt eine E-Mail."
 ---
 
 ## TL;DR
