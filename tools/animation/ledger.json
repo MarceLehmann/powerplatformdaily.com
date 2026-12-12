@@ -854,5 +854,10 @@
       "writes Approved or Rejected plus comments back, and the requester gets an email.",
       "and the requester gets an email."
     ]
+  },
+  "36aba7399719d7daa9adaf20": {
+    "gif": false,
+    "reason": "The post describes an architecture and best practice choices, not a single concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-12"
   }
 }
