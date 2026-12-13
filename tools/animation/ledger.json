@@ -869,5 +869,10 @@
       "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error.",
       "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error."
     ]
+  },
+  "e9c02e3c3b30b9c2a179dbb4": {
+    "gif": false,
+    "reason": "This is a feature announcement about new cost visibility, not a concrete 3 to 5 stage procedure stated in the post text.",
+    "at": "2026-12-13"
   }
 }
