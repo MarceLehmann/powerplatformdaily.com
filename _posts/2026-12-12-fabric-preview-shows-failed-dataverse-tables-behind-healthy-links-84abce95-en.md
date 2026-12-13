@@ -38,6 +38,12 @@ faq:
 - question: What does a 60-minute delay flag mean in the Fabric sync dashboard?
   answer: According to the source dated 2026-12-12, a delay flag means the table crossed
     60 minutes. Row counts on both sides are estimates.
+animation:
+  video: /assets/img/animations/84abce958294c584ce744430-en.mp4
+  poster: /assets/img/animations/84abce958294c584ce744430-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step flow shows how to investigate a failed Dataverse sync in Power Apps by opening Link data, selecting the low latency Dataverse connection, and reading the table error."
 ---
 
 ## TL;DR

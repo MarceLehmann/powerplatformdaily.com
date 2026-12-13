@@ -1,0 +1,38 @@
+{
+ "title": "Fehlgeschlagene Dataverse Sync prüfen",
+ "subtitle": "Link data oeffnen, Verbindung mit niedriger Latenz waehlen und dann den Tabellenfehler prüfen.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "link",
+   "productLabel": "Power Apps",
+   "title": "Link data oeffnen",
+   "actions": [
+    "Link data"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Verbindung mit tiefer Latenz waehlen",
+   "actions": [
+    "Verbindung mit tiefer Latenz"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "Fehler der fehlenden Tabelle lesen",
+   "actions": [
+    "fehlende Tabelle",
+    "Fehler je Zeile"
+   ]
+  }
+ ],
+ "punchline": [
+  "Fehlende Tabelle finden",
+  "Fehler je Zeile lesen"
+ ]
+}

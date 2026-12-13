@@ -1,0 +1,41 @@
+{
+ "title": "Investigate a failed Dataverse sync",
+ "subtitle": "Open Link data, pick the low latency connection, then inspect the missing table error.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "link",
+   "productLabel": "Power Apps",
+   "title": "Open Link data",
+   "actions": [
+    "Link data"
+   ],
+   "evidence": "In Power Apps, open Link data and choose a low-latency Dataverse connection to inspect a missing table."
+  },
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Choose low latency connection",
+   "actions": [
+    "low-latency connection"
+   ],
+   "evidence": "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error."
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "Inspect the missing table error",
+   "actions": [
+    "missing table",
+    "row-level error"
+   ],
+   "evidence": "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error."
+  }
+ ],
+ "punchline": [
+  "Find the failed table",
+  "Read row-level errors"
+ ]
+}

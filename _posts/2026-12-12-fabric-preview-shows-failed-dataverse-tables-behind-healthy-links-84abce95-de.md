@@ -39,6 +39,12 @@ faq:
 - question: Was bedeutet eine Verzögerungsmarkierung von 60 Minuten im Fabric Dashboard?
   answer: Laut Quelle vom 12.12.2026 bedeutet die Markierung, dass die Tabelle 60
     Minuten überschritten hat. Die Zeilenzahlen auf beiden Seiten sind Schätzungen.
+animation:
+  video: /assets/img/animations/84abce958294c584ce744430-de.mp4
+  poster: /assets/img/animations/84abce958294c584ce744430-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit 3 Schritten zeigt, wie eine fehlgeschlagene Dataverse Synchronisierung in Power Apps untersucht wird: Link data oeffnen, die Dataverse Verbindung mit niedriger Latenz waehlen und den Tabellenfehler lesen."
 ---
 
 ## TL;DR

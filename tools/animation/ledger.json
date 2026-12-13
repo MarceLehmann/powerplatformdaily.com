@@ -859,5 +859,15 @@
     "gif": false,
     "reason": "The post describes an architecture and best practice choices, not a single concrete 3 to 5 stage procedure stated in order.",
     "at": "2026-12-12"
+  },
+  "84abce958294c584ce744430": {
+    "gif": true,
+    "reason": "The post gives a concrete 3 step investigation path in Power Apps for a failed Dataverse sync.",
+    "at": "2026-12-13",
+    "evidence": [
+      "In Power Apps, open Link data and choose a low-latency Dataverse connection to inspect a missing table.",
+      "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error.",
+      "select the low-latency Dataverse connection in Link data, choose the missing table, and read its row-level error."
+    ]
   }
 }
