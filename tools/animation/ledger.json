@@ -874,5 +874,15 @@
     "gif": false,
     "reason": "This is a feature announcement about new cost visibility, not a concrete 3 to 5 stage procedure stated in the post text.",
     "at": "2026-12-13"
+  },
+  "e0fd392b46ac7ebaff02919a": {
+    "gif": true,
+    "reason": "The post names exactly three concrete mitigations in order, which can be shown as a 3 step defense sequence.",
+    "at": "2026-12-14",
+    "evidence": [
+      "sanitize incoming prompts",
+      "use data marking and meta-prompting",
+      "grant only minimal, short-lived permissions per Zero Trust"
+    ]
   }
 }

@@ -40,6 +40,12 @@ faq:
 - question: Why should Copilot Studio agent permissions be minimal and short-lived?
   answer: Least-privilege, short-lived access to SharePoint, Outlook and Dataverse
     limits what a hijacked agent can do, shrinking the impact of a successful injection.
+animation:
+  video: /assets/img/animations/e0fd392b46ac7ebaff02919a-en.mp4
+  poster: /assets/img/animations/e0fd392b46ac7ebaff02919a-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Three mitigation steps are shown for Copilot Studio agents: sanitize incoming prompts, separate instructions and data with data marking and meta-prompting, and limit SharePoint, Outlook and Dataverse permissions."
 ---
 
 ## TL;DR

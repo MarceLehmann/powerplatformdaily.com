@@ -41,6 +41,12 @@ faq:
   answer: Least-Privilege-Zugriff begrenzt, was ein gekappter Agent mit SharePoint,
     Outlook und Dataverse anstellen kann, und verringert so den Schaden einer erfolgreichen
     Injection.
+animation:
+  video: /assets/img/animations/e0fd392b46ac7ebaff02919a-de.mp4
+  poster: /assets/img/animations/e0fd392b46ac7ebaff02919a-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Drei Schutzschritte fuer Copilot Studio-Agenten werden gezeigt: eingehende Prompts bereinigen, Anweisungen und Daten mit Data Marking und Meta-Prompting trennen und Berechtigungen fuer SharePoint, Outlook und Dataverse begrenzen."
 ---
 
 ## TL;DR

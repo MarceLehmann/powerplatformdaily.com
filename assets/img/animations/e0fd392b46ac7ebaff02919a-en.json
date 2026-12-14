@@ -1,0 +1,43 @@
+{
+ "title": "Harden Copilot Studio agents",
+ "subtitle": "Use three mitigations to reduce indirect prompt injection risk.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Sanitize incoming prompts",
+   "actions": [
+    "sanitize incoming prompts"
+   ],
+   "evidence": "sanitize incoming prompts"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Separate data and instructions",
+   "actions": [
+    "data marking",
+    "meta-prompting"
+   ],
+   "evidence": "use data marking and meta-prompting"
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Admin",
+   "title": "Grant minimal short lived access",
+   "actions": [
+    "minimal permissions",
+    "short-lived permissions",
+    "Zero Trust"
+   ],
+   "evidence": "grant only minimal, short-lived permissions per Zero Trust"
+  }
+ ],
+ "punchline": [
+  "Reduce likelihood",
+  "and impact"
+ ]
+}

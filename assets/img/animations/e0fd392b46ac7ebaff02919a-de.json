@@ -1,0 +1,40 @@
+{
+ "title": "Copilot Studio-Agenten absichern",
+ "subtitle": "Drei Schutzschritte senken das Risiko indirekter Prompt Injection.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Eingehende Prompts bereinigen",
+   "actions": [
+    "Prompts bereinigen"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Daten und Anweisungen trennen",
+   "actions": [
+    "Data Marking",
+    "Meta-Prompting"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Admin",
+   "title": "Minimale kurzlebige Rechte",
+   "actions": [
+    "minimale Berechtigungen",
+    "kurzlebige Rechte",
+    "Zero Trust"
+   ]
+  }
+ ],
+ "punchline": [
+  "Wahrscheinlichkeit",
+  "und Auswirkung senken"
+ ]
+}
