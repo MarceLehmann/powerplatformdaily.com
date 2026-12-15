@@ -1,0 +1,41 @@
+{
+ "title": "Copilot-Credit-Limits festlegen",
+ "subtitle": "Ausgabenverwaltung aktivieren, Richtlinien setzen, dann Nutzung ueberwachen.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Ausgabenverwaltung aktivieren",
+   "actions": [
+    "Microsoft 365 Admin Center",
+    "aktivieren"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Richtlinien und Limits setzen",
+   "actions": [
+    "Richtlinien setzen",
+    "pro Agent",
+    "Limits und Warnungen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Credit-Verbrauch ueberwachen",
+   "actions": [
+    "ueberwachen",
+    "Copilot Credit consumption"
+   ]
+  }
+ ],
+ "punchline": [
+  "Pro Agent oder Umgebung",
+  "Limits und Warnungen"
+ ]
+}

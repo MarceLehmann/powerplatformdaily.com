@@ -44,6 +44,12 @@ faq:
   answer: 'No, Microsoft lists MCP apps as preview: app content runs in a sandbox,
     tool access follows existing connection and authentication controls, and makers
     can test apps before publishing.'
+animation:
+  video: /assets/img/animations/70242ef36d3e1e47527d1aca-en.mp4
+  poster: /assets/img/animations/70242ef36d3e1e47527d1aca-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A three step sequence shows spending management turned on in the Microsoft 365 admin center, policies set per agent or environment with limits and alerts, then Copilot Credit consumption monitored."
 ---
 
 ## TL;DR

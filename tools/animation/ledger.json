@@ -884,5 +884,20 @@
       "use data marking and meta-prompting",
       "grant only minimal, short-lived permissions per Zero Trust"
     ]
+  },
+  "7a8901a89231fd34de1f8278": {
+    "gif": false,
+    "reason": "The post is a review and strategy summary with heuristics and governance advice, not a concrete 3 to 5 stage procedure.",
+    "at": "2026-12-15"
+  },
+  "70242ef36d3e1e47527d1aca": {
+    "gif": true,
+    "reason": "The post gives a clear 3 stage admin sequence for enabling and managing Copilot Credit spending limits.",
+    "at": "2026-12-15",
+    "evidence": [
+      "turn it on in the Microsoft 365 admin center",
+      "then set policies per agent or environment with limits and alerts",
+      "and monitor Copilot Credit consumption."
+    ]
   }
 }

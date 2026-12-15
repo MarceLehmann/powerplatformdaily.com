@@ -43,6 +43,12 @@ faq:
   answer: 'Nein, Microsoft führt MCP-Apps als Vorschau: die App-Inhalte laufen in
     einer Sandbox, der Toolzugriff folgt den bestehenden Verbindungs- und Authentifizierungssteuerungen,
     und Maker können Apps vorher testen.'
+animation:
+  video: /assets/img/animations/70242ef36d3e1e47527d1aca-de.mp4
+  poster: /assets/img/animations/70242ef36d3e1e47527d1aca-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge in drei Schritten zeigt: Ausgabenverwaltung im Microsoft 365 Admin Center aktivieren, Richtlinien pro Agent oder Umgebung mit Limits und Warnungen setzen, dann den Copilot-Credit-Verbrauch ueberwachen."
 ---
 
 ## TL;DR

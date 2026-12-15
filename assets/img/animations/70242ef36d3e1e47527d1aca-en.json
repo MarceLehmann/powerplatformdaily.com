@@ -1,0 +1,44 @@
+{
+ "title": "Set Copilot Credit spending limits",
+ "subtitle": "Turn on spending management, add policies, then monitor usage.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Turn on spending management",
+   "actions": [
+    "Microsoft 365 admin center",
+    "turn it on"
+   ],
+   "evidence": "turn it on in the Microsoft 365 admin center"
+  },
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Set policies and limits",
+   "actions": [
+    "set policies",
+    "per agent",
+    "limits and alerts"
+   ],
+   "evidence": "then set policies per agent or environment with limits and alerts"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Monitor credit consumption",
+   "actions": [
+    "monitor",
+    "Copilot Credit consumption"
+   ],
+   "evidence": "and monitor Copilot Credit consumption."
+  }
+ ],
+ "punchline": [
+  "Per agent or environment",
+  "Limits and alerts"
+ ]
+}
