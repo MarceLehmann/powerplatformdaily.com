@@ -41,6 +41,12 @@ faq:
     does?
   answer: No, OnChange does not wait for returned promises. Start the operation, handle
     its errors and check the field value before applying results to the form.
+animation:
+  video: /assets/img/animations/4abf52d06bfbc5dcb082eca3-en.mp4
+  poster: /assets/img/animations/4abf52d06bfbc5dcb082eca3-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step flow shows where to enable Async OnSave in app settings, return a promise from the handler, stop saves on validation errors, and handle the timeout or move independent work to background processing."
 ---
 
 ## TL;DR

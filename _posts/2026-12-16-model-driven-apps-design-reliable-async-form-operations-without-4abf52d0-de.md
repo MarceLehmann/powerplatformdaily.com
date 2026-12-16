@@ -41,6 +41,12 @@ faq:
   answer: Nein, OnChange wartet nicht auf zurückgegebene Promises. Starten Sie die
     Operation, behandeln Sie Fehler und prüfen Sie den Feldwert, bevor Sie Ergebnisse
     anzeigen.
+animation:
+  video: /assets/img/animations/4abf52d06bfbc5dcb082eca3-de.mp4
+  poster: /assets/img/animations/4abf52d06bfbc5dcb082eca3-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit vier Schritten zeigt, wo Async OnSave in den App-Einstellungen aktiviert wird, wie der Handler ein Promise zurueckgibt, wie Speichern bei Validierungsfehlern gestoppt wird und wie Timeout oder Hintergrundverarbeitung behandelt werden."
 ---
 
 ## TL;DR

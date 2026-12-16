@@ -899,5 +899,21 @@
       "then set policies per agent or environment with limits and alerts",
       "and monitor Copilot Credit consumption."
     ]
+  },
+  "fee434a7e9ef266dc6063d9c": {
+    "gif": false,
+    "reason": "The post gives advice and FAQs about choosing platforms, tests, harnesses and policies, but it does not state a concrete 3 to 5 stage procedure in order.",
+    "at": "2026-12-16"
+  },
+  "4abf52d06bfbc5dcb082eca3": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage setup and handling sequence for async OnSave handlers.",
+    "at": "2026-12-16",
+    "evidence": [
+      "Edit the app in the maker portal, open its Settings, go to Features and switch on the Async OnSave handler.",
+      "Enable the Async OnSave handler in app settings, return a promise from the handler, and use preventDefaultOnError() to cancel saves that fail validation.",
+      "Enable the Async OnSave handler in app settings, return a promise from the handler, and use preventDefaultOnError() to cancel saves that fail validation.",
+      "Keep each promise within the default 10-second timeout or call disableAsyncTimeout() before any await, and move work that is independent of saving to Power Automate, plug-ins or backend services."
+    ]
   }
 }

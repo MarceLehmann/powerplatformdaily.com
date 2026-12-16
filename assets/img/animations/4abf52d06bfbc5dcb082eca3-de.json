@@ -1,0 +1,52 @@
+{
+ "title": "Zuverlaessiges Async OnSave einrichten",
+ "subtitle": "Async OnSave aktivieren, Promise zurueckgeben, fehlerhafte Saves stoppen und Timeout oder Hintergrundarbeit behandeln.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "gear",
+   "productLabel": "Power Apps",
+   "title": "Async OnSave einschalten",
+   "actions": [
+    "App bearbeiten",
+    "Einstellungen",
+    "Features"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "code",
+   "productLabel": "Power Apps",
+   "title": "Promise aus Handler zurueckgeben",
+   "actions": [
+    "Promise zurueckgeben",
+    "OnSave-Handler"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Speichern bei Validierungsfehler stoppen",
+   "actions": [
+    "preventDefaultOnError()",
+    "Speichern abbrechen"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Timeout behandeln oder auslagern",
+   "actions": [
+    "disableAsyncTimeout()",
+    "Power Automate",
+    "Plug-ins"
+   ]
+  }
+ ],
+ "punchline": [
+  "Zuverlaessige Async-Saves",
+  "ohne Nutzer zu blockieren"
+ ]
+}

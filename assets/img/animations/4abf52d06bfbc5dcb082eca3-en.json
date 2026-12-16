@@ -1,0 +1,56 @@
+{
+ "title": "Set up reliable async OnSave",
+ "subtitle": "Enable Async OnSave, return a promise, stop failed saves and handle timeout or background work.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "gear",
+   "productLabel": "Power Apps",
+   "title": "Turn on Async OnSave",
+   "actions": [
+    "Edit the app",
+    "Settings",
+    "Features"
+   ],
+   "evidence": "Edit the app in the maker portal, open its Settings, go to Features and switch on the Async OnSave handler."
+  },
+  {
+   "product": "powerapps",
+   "icon": "code",
+   "productLabel": "Power Apps",
+   "title": "Return a promise from handler",
+   "actions": [
+    "return a promise",
+    "OnSave handler"
+   ],
+   "evidence": "Enable the Async OnSave handler in app settings, return a promise from the handler, and use preventDefaultOnError() to cancel saves that fail validation."
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Cancel save on validation failure",
+   "actions": [
+    "preventDefaultOnError()",
+    "cancel saves"
+   ],
+   "evidence": "Enable the Async OnSave handler in app settings, return a promise from the handler, and use preventDefaultOnError() to cancel saves that fail validation."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Handle timeout or move work out",
+   "actions": [
+    "disableAsyncTimeout()",
+    "Power Automate",
+    "plug-ins"
+   ],
+   "evidence": "Keep each promise within the default 10-second timeout or call disableAsyncTimeout() before any await, and move work that is independent of saving to Power Automate, plug-ins or backend services."
+  }
+ ],
+ "punchline": [
+  "Reliable async saves",
+  "without blocking users"
+ ]
+}
