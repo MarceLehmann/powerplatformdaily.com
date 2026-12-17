@@ -211,3 +211,13 @@ header .post-desc, #toc-bar .label, #search-results a, h1, h2, h3, h4, h5 {
 // Design-Audit 17.12.2026: Textlinks unter der Einleitung als Tippflaeche mindestens 44 px hoch.
 .home-intro p.small { font-size: 0.875rem; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .home-intro p.small a { display: inline-flex; align-items: center; min-height: 44px; margin-left: 0 !important; }
+
+// Design-Audit 17.12.2026: Blaetterpfeile und Seitenzahlen als Tippflaeche mindestens 44 x 44 px.
+.pagination .page-link {
+	min-width: 44px;
+	min-height: 44px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.pagination .page-index { min-height: 44px; display: flex; align-items: center; }
