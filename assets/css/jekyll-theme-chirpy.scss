@@ -192,3 +192,22 @@ header .post-desc, #toc-bar .label, #search-results a, h1, h2, h3, h4, h5 {
 .post-navigation .btn::before {
 	content: attr(data-label);
 }
+
+// Design-Audit 17.12.2026: Archivtitel umbrechen statt mit Ellipse kuerzen (bei 360 px voll lesbar).
+// Die Timeline-Linie (::before) folgt der Zeilenhoehe, damit sie bei zweizeiligen Titeln nicht abreisst.
+#archives ul li {
+	white-space: normal;
+	overflow: visible;
+	text-overflow: clip;
+	line-height: 1.45;
+	padding: 0.6rem 0;
+	overflow-wrap: anywhere;
+	&::before { height: 100%; top: 0; }
+}
+
+// Design-Audit 17.12.2026: Meta-Texte (Datum, Kategorie) mindestens 14 px.
+.post-meta, .post-meta .categories { font-size: 0.875rem; }
+
+// Design-Audit 17.12.2026: Textlinks unter der Einleitung als Tippflaeche mindestens 44 px hoch.
+.home-intro p.small { font-size: 0.875rem; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.home-intro p.small a { display: inline-flex; align-items: center; min-height: 44px; margin-left: 0 !important; }

@@ -167,12 +167,10 @@ pwa:
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
-# jekyll-paginate counts *all* posts (both languages) toward each page, so with
-# DE/EN pairs sharing the _posts collection, a per-language-filtered homepage
-# can't line up with paginator.total_pages without a custom generator. Set high
-# enough that the homepage stays a single page for the foreseeable archive size;
-# revisit with a real per-language collection split if the archive outgrows this.
-paginate: 300
+# Startseite: jekyll-paginate zaehlt alle Beitraege beider Sprachen (DE/EN-Paare im selben
+# _posts-Ordner). Die Startseite zeigt nur EN, also ergeben 24 gezaehlte Beitraege rund 12
+# sichtbare Karten pro Seite (Design-Audit 17.12.2026). Archiv und Kategorien bleiben vollstaendig.
+paginate: 24
 paginate_path: "/page:num/" # Slash am Ende: Links zeigen direkt auf das Ziel, keine 301-Weiterleitung
 
 # The base URL of your site
