@@ -915,5 +915,10 @@
       "Enable the Async OnSave handler in app settings, return a promise from the handler, and use preventDefaultOnError() to cancel saves that fail validation.",
       "Keep each promise within the default 10-second timeout or call disableAsyncTimeout() before any await, and move work that is independent of saving to Power Automate, plug-ins or backend services."
     ]
+  },
+  "b071d0b2c73d996557724a41": {
+    "gif": false,
+    "reason": "The post is a news update with conditions and FAQs, but it does not state a concrete 3 to 5 step sequence to depict without inventing stages.",
+    "at": "2026-12-19"
   }
 }
