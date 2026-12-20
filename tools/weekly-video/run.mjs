@@ -115,7 +115,7 @@ for (const lang of langs) {
     labels: {
       why: '', kicker: T.kicker, week: T.week.replace('{kw}', kw), range: rangeLabel(win.from, win.to, lang, T.months), aiNotice: T.aiNotice,
       outroLine: T.outroLine, source: T.source,
-      footer: lang === 'de' ? 'Stimme und Untertitel sind KI-generiert. Zusammenfassungen nach Quelle.' : 'Voice and subtitles are AI-generated. Summaries follow their sources.',
+      footer: lang === 'de' ? 'Gesprochen mit einer KI-Kopie meiner Stimme. Zusammenfassungen nach Quelle.' : 'Narrated with an AI copy of my voice. Summaries follow their sources.',
     },
     introEnd: items[0].start, outroStart: startOf(outroSeg), items, words: words.map(w => ({ t: w.t, s: w.s, e: w.e })),
   };
@@ -194,8 +194,8 @@ function youtubeDoc({ lang, site, sel, win, kw, items, props, T }) {
     ? `Die Top ${sel.picked.length} der Kalenderwoche ${kw} von ${site.name}: ${tags.join(', ')}. Jeder Beitrag ist eine Kurzfassung mit Quelle.`
     : `The top ${sel.picked.length} of week ${kw} on ${site.name}: ${tags.join(', ')}. Each post is a short summary with its source.`;
   const notice = lang === 'de'
-    ? 'Hinweis: Stimme (KI-Klon der Stimme von Marcel Lehmann) und Untertitel sind KI-generiert. Die Beiträge fassen fremde Artikel zusammen, die Originale stehen oben bei jeder Quelle.'
-    : 'Note: The voice (an AI clone of Marcel Lehmann\'s voice) and the subtitles are AI-generated. The posts summarise third-party articles; the originals are linked above with each source.';
+    ? 'Hinweis: Gesprochen mit einer KI-Kopie meiner Stimme (Marcel Lehmann), die Untertitel sind KI-generiert. Die Beiträge fassen fremde Artikel zusammen, die Originale stehen oben bei jeder Quelle.'
+    : 'Note: Narrated with an AI copy of my voice (Marcel Lehmann); the subtitles are AI-generated. The posts summarise third-party articles; the originals are linked above with each source.';
   return `# YouTube ${site.name} ${lang.toUpperCase()} KW${kw}\n\nTitel (${title.length} Zeichen):\n${title}\n\nBeschreibung:\n${intro}\n\n${chapters ? (lang === 'de' ? 'Kapitel' : 'Chapters') + '\n' + chapters + '\n\n' : ''}${lang === 'de' ? 'Beiträge und Quellen' : 'Posts and sources'}\n${srcs}\n\n${notice}\n${lang === 'de' ? 'Mehr' : 'More'}: https://${site.domain}\n\nStudio-Einstellung (von Hand oder per Buffer isAiGenerated): "Veränderte oder synthetische Inhalte" = Ja.\n`;
 }
 function linkedinDoc({ lang, site, sel, kw }) {
@@ -203,7 +203,7 @@ function linkedinDoc({ lang, site, sel, kw }) {
     ? `Die Top ${sel.picked.length}, die ich diese Woche auf ${site.name} gesammelt habe (Kalenderwoche ${kw}).`
     : `The top ${sel.picked.length} I collected on ${site.name} this week (week ${kw}).`;
   const list = sel.picked.map(x => `→ ${ss(x[lang].title)} (${lang === 'de' ? 'Quelle' : 'Source'}: ${x[lang].source})`).join('\n');
-  const tail = lang === 'de' ? 'Stimme und Untertitel im Video sind KI-generiert. Alle Links im ersten Kommentar.' : 'The voice and subtitles in the video are AI-generated. All links in the first comment.';
+  const tail = lang === 'de' ? 'Gesprochen mit einer KI-Kopie meiner Stimme. Alle Links im ersten Kommentar.' : 'Narrated with an AI copy of my voice. All links in the first comment.';
   const links = sel.picked.map(x => `${ss(x[lang].title)}: https://${site.domain}${x[lang].permalink}`).join('\n');
   return `# LinkedIn ${site.name} ${lang.toUpperCase()} KW${kw}\n\nPosttext (erster Satz = persönlicher Satz von Marcel, vor Freigabe prüfen oder ersetzen):\n${lead}\n\n${list}\n\n${tail}\n\nErster Kommentar:\n${site.domain}: https://${site.domain}/?utm_source=linkedin&utm_medium=wochenvideo\n${links}\n`;
 }
@@ -221,8 +221,8 @@ function shortDoc({ lang, site, sel, win, kw, plan, T }) {
     return `${i + 1}. ${ss(p.title)}\n   ${lang === 'de' ? 'Zusammenfassung' : 'Summary'}: https://${site.domain}${p.permalink}\n   ${T.source}: ${p.source} ${p.sourceUrl}`;
   }).join('\n');
   const notice = lang === 'de'
-    ? 'Hinweis: Stimme (KI-Klon der Stimme von Marcel Lehmann) und Untertitel sind KI-generiert. Die Beiträge fassen fremde Artikel zusammen, die Originale stehen bei jeder Quelle.'
-    : "Note: The voice (an AI clone of Marcel Lehmann's voice) and the subtitles are AI-generated. The posts summarise third-party articles; the originals are linked with each source.";
+    ? 'Hinweis: Gesprochen mit einer KI-Kopie meiner Stimme (Marcel Lehmann), die Untertitel sind KI-generiert. Die Beiträge fassen fremde Artikel zusammen, die Originale stehen bei jeder Quelle.'
+    : "Note: Narrated with an AI copy of my voice (Marcel Lehmann); the subtitles are AI-generated. The posts summarise third-party articles; the originals are linked with each source.";
   const hash = ['#Shorts', '#PowerPlatform', ...tags.map(t => '#' + t.replace(/[^A-Za-z0-9]/g, ''))].join(' ');
   const description = `${intro}\n\n${srcs}\n\n${notice}\n${lang === 'de' ? 'Alle Beiträge' : 'All posts'}: https://${site.domain}\n\n${hash}`;
   return `# YouTube Short ${site.name} ${lang.toUpperCase()} KW${kw}\n\nTitel (${title.length} Zeichen):\n${title}\n\nBeschreibung:\n${description}\n`;
