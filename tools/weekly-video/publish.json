@@ -12,14 +12,18 @@
   "slots": {
     "daily": {
       "weekday": 0,
-      "time": "18:00"
+      "time": "12:00"
     },
     "governance": {
-      "weekday": 1,
-      "time": "07:00"
+      "weekday": 0,
+      "time": "12:00"
     }
   },
   "hostPath": "wochenvideo",
   "hostBranch": "main",
-  "hostPagesBase": "https://marcelehmann.github.io/linkedin-assets"
+  "hostPagesBase": "https://marcelehmann.github.io/linkedin-assets",
+  "linkedin": {
+    "lang": "de",
+    "channelId": "69df2a3e031bfa423c05ed95"
+  }
 }
