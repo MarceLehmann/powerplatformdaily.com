@@ -79,6 +79,8 @@ jobs:
         working-directory: tools/weekly-video
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          AZURE_FOUNDRY_ENDPOINT: ${{ secrets.AZURE_FOUNDRY_ENDPOINT }} # Relevanz-Saetze umschreiben (Foundry gpt-54-ab, Marcel 20.12.2026)
+          AZURE_FOUNDRY_API_KEY: ${{ secrets.AZURE_FOUNDRY_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }} # Relevanz-Saetze umschreiben (claude-haiku-5-5)
           WEEK: ${{ inputs.week }}
           DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
