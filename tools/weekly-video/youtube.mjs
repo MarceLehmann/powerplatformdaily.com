@@ -76,7 +76,8 @@ const norm = t => String(t || '').split(/\s+/).filter(Boolean).join(' ').toLower
 
 const when = slotFor();
 console.log(`${siteId} KW${kw}/${year}, publishAt ${when} (${apply ? 'APPLY' : 'Trockenlauf'})`);
-const metas = ['de', 'en'].map(lang => ({ lang, ...readMeta(lang) }));
+// Sprachen fuer den Tip-Kanal: publish.json youtubeLangs (Marcel 20.12.2026: nur Englisch auf Tip)
+const metas = (cfg.youtubeLangs || ['de', 'en']).map(lang => ({ lang, ...readMeta(lang) }));
 for (const m of metas) {
   console.log(`[${m.lang}] ${m.title} | ${fs.existsSync(m.file) ? 'Video da' : 'VIDEO FEHLT'}`);
   if (!fs.existsSync(m.file)) throw new Error('Video fehlt: ' + m.file);
