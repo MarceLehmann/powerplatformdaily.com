@@ -1,6 +1,7 @@
 // Relevanz-Saetze vor dem Vertonen umschreiben (ein LLM-Schritt, mit zwingendem Rueckfall auf den Originalsatz).
 // Quellen der Saetze sind oeffentliche News-Zusammenfassungen, keine Kundendaten.
 // Anbieter (Reihenfolge):
+//   0. Azure AI Foundry per Schluessel (GitHub Action: AZURE_FOUNDRY_ENDPOINT + AZURE_FOUNDRY_API_KEY, Deployment gpt-54-ab wie Auto-GIF), Marcel 20.12.2026
 //   1. Anthropic Messages API, wenn ANTHROPIC_API_KEY gesetzt ist (GitHub Action: Repo-Secret), Modell claude-haiku-5-5
 //   2. Azure AI Foundry per az-Token (nur lokal): REWRITE_FOUNDRY_ENDPOINT (+ optional REWRITE_FOUNDRY_SUBSCRIPTION), nie mit Schluessel
 //   3. sonst Originalsatz (GitHub Models ist eingestellt)
@@ -53,6 +54,10 @@ function azToken(subscription) {
 // Liefert { name, url, headers, body } je nach Anbieter oder null, wenn keiner konfiguriert ist
 export function providerRequest(messages, env = process.env, getToken = azToken) {
   if (env.REWRITE_DISABLE === '1') return null;
+  if (env.AZURE_FOUNDRY_ENDPOINT && env.AZURE_FOUNDRY_API_KEY) {
+    const dep = env.REWRITE_FOUNDRY_DEPLOYMENT || 'gpt-54-ab';
+    return { name: 'foundry-key', url: `${env.AZURE_FOUNDRY_ENDPOINT.replace(/\/+$/, '')}/openai/deployments/${dep}/chat/completions?api-version=2025-04-01-preview`, headers: { 'api-key': env.AZURE_FOUNDRY_API_KEY, 'Content-Type': 'application/json' }, body: { messages, max_completion_tokens: 4000 } };
+  }
   if (env.ANTHROPIC_API_KEY) {
     return { name: 'anthropic', url: ANTHROPIC_URL, headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' }, body: { model: env.REWRITE_MODEL || ANTHROPIC_MODEL, max_tokens: 4000, thinking: { type: 'disabled' }, messages } };
   }
@@ -81,9 +86,8 @@ export async function rewriteRelevance({ items, lang, env = process.env, fetchFn
     if (!req) { log(`[rewrite ${lang}] kein LLM konfiguriert, Originalsaetze bleiben`); return out; }
     const r = await fetchFn(req.url, { method: 'POST', headers: req.headers, body: JSON.stringify(req.body), signal: AbortSignal.timeout(60000) });
     if (!r.ok) {
-      const key = env.ANTHROPIC_API_KEY;
       let body = (await r.text()).slice(0, 160);
-      if (key) body = body.split(key).join('***');
+      for (const key of [env.ANTHROPIC_API_KEY, env.AZURE_FOUNDRY_API_KEY]) if (key) body = body.split(key).join('***');
       throw new Error(`${req.name} HTTP ${r.status}: ${body}`);
     }
     const j = await r.json();
