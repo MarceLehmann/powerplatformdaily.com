@@ -115,6 +115,15 @@ for (const m of metas) {
   if (!loc) throw new Error('YouTube lieferte keine Upload-Adresse');
   const done = await (await yt(tok, loc, { method: 'PUT', body: bytes, headers: { 'Content-Type': 'video/mp4' } })).json();
   console.log(`  [${m.lang}] hochgeladen https://youtu.be/${done.id} (privat, oeffentlich ab ${when})`);
+  const pl = (cfg.playlists || {})[m.lang];
+  if (pl && done.id) {
+    // Getrennte Playlists DE und EN (Rat 20.12.2026). Fehler hier stoppt den Lauf nicht, das Video ist schon oben.
+    try {
+      await yt(tok, 'https://www.googleapis.com/youtube/v3/playlistItems?part=snippet', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ snippet: { playlistId: pl, position: 0, resourceId: { kind: 'youtube#video', videoId: done.id } } }) });
+      console.log(`  [${m.lang}] in Playlist ${pl}`);
+    } catch (e) { console.log(`  [${m.lang}] Playlist ${pl} fehlgeschlagen: ${e.message}`); }
+  }
   results.push({ lang: m.lang, id: done.id, publishAt: when, title: m.title });
 }
 fs.writeFileSync(path.join(dir, 'youtube-uploads.json'), JSON.stringify(results, null, 2));
