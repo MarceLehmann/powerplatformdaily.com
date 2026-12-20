@@ -22,8 +22,8 @@
   "hostPath": "wochenvideo",
   "hostBranch": "main",
   "hostPagesBase": "https://marcelehmann.github.io/linkedin-assets",
-  "linkedin": {
-    "lang": "de",
-    "channelId": "69df2a3e031bfa423c05ed95"
+  "playlists": {
+    "de": "PLBXYSFfED5kI",
+    "en": "PLLMgRIZjHpps"
   }
 }
