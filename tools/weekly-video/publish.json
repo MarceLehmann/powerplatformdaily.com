@@ -3,7 +3,7 @@
   "hostRepo": "MarceLehmann/linkedin-assets",
   "channels": {
     "de": {
-      "nameStartsWith": "Marcel Lehmann"
+      "name": "PowerPlatformAcademy.online"
     },
     "en": {
       "name": "PowerPlatformTip"
