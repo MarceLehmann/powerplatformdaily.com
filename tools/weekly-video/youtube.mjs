@@ -1,7 +1,7 @@
 // Wochenvideo direkt auf YouTube hochladen (ersetzt Buffer, seit 20.12.2026).
 // Deutsch und Englisch kommen beide auf PowerPlatformTip (Entscheid Marcel 20.12.2026). Buffer erlaubt nur einen
 // YouTube-Beitrag pro Kanal und Tag, darum der direkte Weg. Upload als privat mit publishAt = Slot aus publish.json,
-// YouTube schaltet selbst frei. Gleicher Titel bereits auf dem Kanal = uebersprungen (kein Doppel bei Wiederholung).
+// YouTube schaltet selbst frei. Video derselben Woche, Sprache und Seite bereits auf dem Kanal = uebersprungen.
 //   node youtube.mjs --dir out/2026-W51            Trockenlauf: Titel, Slot, Kanal (kein Upload)
 //   node youtube.mjs --dir out/2026-W51 --apply    hochladen
 // Secrets (nie ausgeben): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Kanal PowerPlatformTip).
@@ -86,12 +86,22 @@ if (!apply) process.exit(0);
 const tok = await accessToken();
 const ch = (await (await yt(tok, 'https://www.googleapis.com/youtube/v3/channels?part=snippet,contentDetails&mine=true')).json()).items?.[0];
 if (!ch || ch.id !== EXPECTED_CHANNEL) throw new Error(`Falscher Kanal: ${ch ? ch.id + ' ' + ch.snippet.title : 'keiner'}, erwartet PowerPlatformTip`);
+// Doppelschutz nach Woche, Sprache und Seite, nicht nach ganzem Titel: ein neuer Lauf kann andere Meldungen waehlen
+// (Top 3 statt Top 4). Quellen: Uploads-Playlist plus Suche forMine (findet auch eben hochgeladene, private Videos).
 const uploads = ch.contentDetails.relatedPlaylists.uploads;
-const known = new Set(((await (await yt(tok, `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${uploads}`)).json()).items || []).map(i => norm(i.snippet.title)));
+const titles = [];
+for (const i of ((await (await yt(tok, `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${uploads}`)).json()).items || [])) titles.push(i.snippet.title);
+for (const q of [`KW ${kw}/${year}`, `Week ${kw}, ${year}`]) {
+  const r = await (await yt(tok, `https://www.googleapis.com/youtube/v3/search?part=snippet&forMine=true&type=video&maxResults=25&q=${encodeURIComponent(q)}`)).json();
+  for (const i of r.items || []) titles.push(i.snippet.title);
+}
+const suffix = t => t.split('|').pop().trim().toLowerCase();
+const weekMark = lang => lang === 'de' ? `kw ${kw}/${year}` : `week ${kw}, ${year}`;
+const already = m => titles.some(t => norm(t).includes(weekMark(m.lang)) && suffix(t) === suffix(m.title));
 
 const results = [];
 for (const m of metas) {
-  if (known.has(norm(m.title))) { console.log(`  [${m.lang}] schon auf dem Kanal, uebersprungen`); results.push({ lang: m.lang, skipped: true }); continue; }
+  if (already(m)) { console.log(`  [${m.lang}] schon auf dem Kanal, uebersprungen`); results.push({ lang: m.lang, skipped: true }); continue; }
   const bytes = fs.readFileSync(m.file);
   const meta = {
     snippet: { title: m.title, description: m.description, categoryId: '28', defaultLanguage: m.lang, defaultAudioLanguage: m.lang },
