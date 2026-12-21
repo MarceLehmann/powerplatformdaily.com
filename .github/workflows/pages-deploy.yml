@@ -67,6 +67,11 @@ jobs:
       - name: Check rendered site
         run: bundle exec ruby tools/check-site.rb "_site${{ steps.pages.outputs.base_path }}"
 
+      # Canonical-Pruefung (21.12.2026): jede indexierbare Seite hat genau einen Canonical auf sich selbst,
+      # Weiterleitungsseiten sind noindex, Sitemap-URLs sind indexierbar. Fehler stoppen den Deploy.
+      - name: Check canonicals
+        run: node tools/check-canonicals.mjs "_site${{ steps.pages.outputs.base_path }}"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
