@@ -920,5 +920,20 @@
     "gif": false,
     "reason": "The post is a news update with conditions and FAQs, but it does not state a concrete 3 to 5 step sequence to depict without inventing stages.",
     "at": "2026-12-19"
+  },
+  "33534d1471b4fe8cf6d78868": {
+    "gif": false,
+    "reason": "This is a roadmap and announcement summary without a concrete 3 to 5 stage procedure stated in the post text.",
+    "at": "2026-12-22"
+  },
+  "28753c40bfbe8a355f911b13": {
+    "gif": false,
+    "reason": "This post is a capability and usage summary with comparisons and lists, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-22"
+  },
+  "f45d17d881e7f742953d3289": {
+    "gif": false,
+    "reason": "This is a release summary listing new features and settings, not a concrete 3 to 5 stage procedure stated in the post text.",
+    "at": "2026-12-22"
   }
 }
