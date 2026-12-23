@@ -117,7 +117,7 @@
         {{- title_full -}}
       {%- else -%}
         {%- comment -%} zu lang: ohne Seitenname, bei Bedarf an der Wortgrenze auf 60 Zeichen gekuerzt {%- endcomment -%}
-        {%- include seo-trim.html text=title max=60 -%}
+        {%- include seo-trim.html text=title max=60 tol=10 -%}
       {%- endif -%}
     {%- else -%}
       {%- if site.title.size < 30 and site.seo_title_pad -%}{{- site.title }}: {{ site.seo_title_pad -}}{%- else -%}{{- site.title -}}{%- endif -%}
