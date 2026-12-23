@@ -18,22 +18,23 @@
   {%- for _sep in _seps -%}
     {%- assign _parts = _st | split: _sep -%}
     {%- if _parts.size > 1 -%}
+      {%- comment -%} jede Grenze einzeln pruefen (mit Punkt und Abkuerzungstest), die letzte gueltige behalten {%- endcomment -%}
       {%- assign _acc = _parts | first -%}
+      {%- assign _best = '' -%}
       {%- for _p in _parts offset: 1 -%}
-        {%- assign _try = _acc | append: _sep | append: _p -%}
-        {%- if _try.size <= include.max -%}{%- assign _acc = _try -%}{%- else -%}{%- break -%}{%- endif -%}
+        {%- assign _cand = _acc | strip -%}
+        {%- assign _abk = false -%}
+        {%- if _sep == '. ' -%}
+          {%- assign _cand = _cand | append: '.' -%}
+          {%- assign _lw = _cand | split: ' ' | last | downcase | remove_first: '(' -%}
+          {%- assign _lw = ' ' | append: _lw | append: ' ' -%}
+          {%- if ' z. b. e.g. i.e. bzw. ca. nr. inkl. vs. usw. etc. evtl. ggf. ' contains _lw -%}{%- assign _abk = true -%}{%- endif -%}
+        {%- endif -%}
+        {%- if _cand.size > include.max -%}{%- break -%}{%- endif -%}
+        {%- if _abk == false and _cand.size >= _min -%}{%- assign _best = _cand -%}{%- endif -%}
+        {%- assign _acc = _acc | append: _sep | append: _p -%}
       {%- endfor -%}
-      {%- assign _acc = _acc | strip -%}
-      {%- assign _abk = false -%}
-      {%- if _sep == '. ' -%}
-        {%- assign _acc = _acc | append: '.' -%}
-        {%- assign _lw = _acc | split: ' ' | last | downcase -%}
-        {%- assign _lw = ' ' | append: _lw | append: ' ' -%}
-        {%- if ' z. b. e.g. i.e. bzw. ca. nr. inkl. vs. usw. etc. evtl. ggf. ' contains _lw -%}{%- assign _abk = true -%}{%- endif -%}
-      {%- endif -%}
-      {%- if _abk == false and _acc.size >= _min and _acc.size <= include.max and _acc.size < _st.size -%}
-        {%- assign _res = _acc -%}{%- break -%}
-      {%- endif -%}
+      {%- if _best != '' -%}{%- assign _res = _best -%}{%- break -%}{%- endif -%}
     {%- endif -%}
   {%- endfor -%}
   {%- if _res != '' -%}
@@ -42,7 +43,8 @@
     {%- assign _m1 = include.max | minus: 1 -%}
     {%- assign _cut = _st | slice: 0, _m1 -%}
     {%- assign _next = _st | slice: _m1, 1 -%}
-    {%- if _next != ' ' -%}
+    {%- assign _endc = _cut | slice: -1, 1 -%}
+    {%- if _next != ' ' and _endc != ' ' -%}
       {%- assign _words = _cut | split: ' ' -%}
       {%- if _words.size > 1 -%}{%- assign _words = _words | pop -%}{%- endif -%}
       {%- assign _cut = _words | join: ' ' -%}

@@ -83,8 +83,11 @@
   {%- if d_parts.size > 1 -%}
     {%- assign d_tail = d_parts[1] | split: '" />' -%}
     {%- assign d_orig = d_tail[0] -%}
-    {%- if d_orig.size > 155 -%}
-      {%- capture d_new -%}{% include seo-trim.html text=d_orig max=155 %}{%- endcapture -%}
+    {%- comment -%} Auf dem Klartext kuerzen und danach neu maskieren, sonst schneidet die Kuerzung mitten in «&amp;» (wie powerplatformtip). {%- endcomment -%}
+    {%- assign d_plain = d_orig | replace: '&amp;', '&' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&lt;', '<' | replace: '&gt;', '>' -%}
+    {%- if d_plain.size > 155 -%}
+      {%- capture d_new -%}{% include seo-trim.html text=d_plain max=155 %}{%- endcapture -%}
+      {%- assign d_new = d_new | escape_once -%}
       {%- assign seo_tags = seo_tags | replace: d_orig, d_new -%}
     {%- endif -%}
   {%- endif -%}
