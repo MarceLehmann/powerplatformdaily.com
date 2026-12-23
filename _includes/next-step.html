@@ -1,0 +1,15 @@
+{%- comment -%}
+  Ruhiger Nächster-Schritt-Block unter jedem Beitrag (Website-Check 22.12.2026, Punkt 6): reiner Text, keine Kachel.
+  Ausblenden je Beitrag mit «next_step: false» im Front Matter. Messung über utm_source=daily.
+{%- endcomment -%}
+{%- unless page.next_step == false -%}
+{%- assign _slug = page.slug | default: 'beitrag' | slice: 0, 40 -%}
+{%- assign _u = 'utm_source=daily&amp;utm_medium=post&amp;utm_campaign=naechster-schritt&amp;utm_content=' | append: _slug -%}
+<aside class="post-next-step mt-5 pt-3 border-top" aria-label="{% if page.lang == 'de' %}Nächster Schritt{% else %}Next step{% endif %}">
+  {%- if page.lang == 'de' %}
+  <p class="mb-0"><strong>Selbst ausprobieren statt nur lesen?</strong> In den <a href="https://www.powerplatformacademy.online/workshops?{{ _u }}">Gratis-Workshops der Power Platform Academy</a> baust du live einen Ablauf mit Power Automate oder Power Apps, online und auf Deutsch, in 30 bis 45 Minuten. Praxisfälle aus dem KMU-Alltag kommen jeden Montag im <a href="https://kmupower.com/newsletter?{{ _u }}">KMUpower Impuls</a>, kostenlos per Mail.</p>
+  {%- else %}
+  <p class="mb-0"><strong>Want to try it yourself?</strong> In the <a href="https://www.powerplatformacademy.online/workshops?{{ _u }}">free live workshops of the Power Platform Academy</a> you build a flow with Power Automate or Power Apps in 30 to 45 minutes, online and in German. Practical cases from small and mid-sized businesses arrive every Monday in the <a href="https://kmupower.com/newsletter?{{ _u }}">KMUpower Impuls</a> (in German, free by email).</p>
+  {%- endif %}
+</aside>
+{%- endunless -%}
