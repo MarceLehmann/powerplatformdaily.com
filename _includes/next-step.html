@@ -3,7 +3,7 @@
   Ausblenden je Beitrag mit «next_step: false» im Front Matter. Messung über utm_source=daily.
 {%- endcomment -%}
 {%- unless page.next_step == false -%}
-{%- assign _slug = page.slug | default: 'beitrag' | slice: 0, 40 -%}
+{%- assign _slug = page.slug | default: 'beitrag' | slice: 0, 40 | url_encode -%}
 {%- assign _u = 'utm_source=daily&amp;utm_medium=post&amp;utm_campaign=naechster-schritt&amp;utm_content=' | append: _slug -%}
 <aside class="post-next-step mt-5 pt-3 border-top" aria-label="{% if page.lang == 'de' %}Nächster Schritt{% else %}Next step{% endif %}">
   {%- if page.lang == 'de' %}
