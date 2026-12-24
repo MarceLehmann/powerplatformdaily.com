@@ -1,0 +1,29 @@
+{%- comment -%}
+  FAQPage JSON-LD for the site FAQ page (_tabs/faq.md), all question/answer pairs, no count limit.
+  Source is page.faq_sections in the front matter of that page, which also renders the visible FAQ,
+  so markup and visible text cannot drift apart. Questions and answers run through the same kramdown
+  conversion as the page body (smart quotes, links) and are reduced to plain text; tools/check-site.rb
+  compares them with the visible block div.page-faq. For curated posts use post-faq.html instead.
+{%- endcomment -%}
+{%- if page.faq_sections and page.faq_sections.size > 0 -%}
+{%- assign faq_items = '' | split: '' -%}
+{%- for section in page.faq_sections -%}{%- assign faq_items = faq_items | concat: section.items -%}{%- endfor -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+  "mainEntity": [
+{%- for item in faq_items -%}
+{%- assign faq_q = item.question | markdownify | strip_html | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | normalize_whitespace -%}
+{%- assign faq_a = item.answer | markdownify | strip_html | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&' | normalize_whitespace -%}
+    {
+      "@type": "Question",
+      "name": {{ faq_q | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ faq_a | jsonify }} }
+    }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor %}
+  ]
+}
+</script>
+{%- endif -%}

@@ -24,6 +24,25 @@ fa_missing = Dir.glob(File.join(site_dir, '**/*.html')).flat_map do |html_path|
 end.uniq.reject { |name| fa_css.include?(".#{name}") }
 raise "Font Awesome classes without CSS rule (run tools/subset-fontawesome.py): #{fa_missing.join(', ')}" unless fa_missing.empty?
 
+# Site FAQ page (_tabs/faq.md): the visible block div.page-faq and the FAQPage JSON-LD both come from
+# page.faq_sections (_includes/page-faq-jsonld.html). Unlike post FAQs there is no fixed count and no word cap.
+site_faq_path = File.join(site_dir, 'faq/index.html')
+if File.file?(site_faq_path)
+  site_faq = Nokogiri::HTML(File.read(site_faq_path))
+  site_faq_pages = site_faq.css('script[type="application/ld+json"]').map { |node| JSON.parse(node.text) }.select { |data| data.is_a?(Hash) && data['@type'] == 'FAQPage' }
+  site_faq_blocks = site_faq.css('div.page-faq')
+  raise 'Site FAQ: expected exactly one FAQPage block and one div.page-faq' unless site_faq_pages.size == 1 && site_faq_blocks.size == 1
+  squish = ->(text) { text.to_s.split.join(' ') }
+  site_faq_entities = site_faq_pages.first['mainEntity']
+  site_faq_questions = site_faq_blocks.first.css('h3').map { |node| squish.(node.text) }
+  site_faq_answers = site_faq_blocks.first.css('p').map { |node| squish.(node.text) }
+  raise 'Site FAQ: FAQPage has no questions' unless site_faq_entities.is_a?(Array) && !site_faq_entities.empty?
+  raise 'Site FAQ: every question needs exactly one answer paragraph' unless site_faq_questions.size == site_faq_answers.size
+  raise 'Site FAQ: FAQPage questions differ from the visible text' unless site_faq_entities.map { |entity| squish.(entity['name']) } == site_faq_questions
+  raise 'Site FAQ: FAQPage answers differ from the visible text' unless site_faq_entities.map { |entity| squish.(entity.dig('acceptedAnswer', 'text')) } == site_faq_answers
+  raise 'Site FAQ: FAQPage language differs from the page language' unless site_faq_pages.first['inLanguage'] == site_faq.at_css('html')['lang']
+end
+
 pages = required_pages + Dir.glob(File.join(site_dir, '**/posts/*/index.html')).map { |path| path.delete_prefix("#{site_dir}/") }
 pages.each do |path|
   document = Nokogiri::HTML(File.read(File.join(site_dir, path)))
