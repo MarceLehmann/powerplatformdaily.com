@@ -52,7 +52,7 @@
     {%- endif -%}
     {%- comment -%} offene Klammer am Ende ("(adjustable from 1") ganz entfernen {%- endcomment -%}
     {%- assign _ps = _cut | split: '(' -%}
-    {%- if _ps.size > 1 -%}{%- assign _pl = _ps | last -%}{%- unless _pl contains ')' -%}{%- assign _cut = _ps | pop | join: '(' | strip -%}{%- endunless -%}{%- endif -%}
+    {%- if _ps.size > 1 -%}{%- assign _pl = _ps | last -%}{%- unless _pl contains ')' -%}{%- assign _ohne = _ps | pop | join: '(' | strip -%}{%- if _ohne != '' -%}{%- assign _cut = _ohne -%}{%- endif -%}{%- endunless -%}{%- endif -%}
     {%- assign _stop = ' a an the and or of for to in on at by with from via vs as und oder für mit von zu im am auf aus bei ohne über der die das den dem des ein eine einen einem einer & ' -%}
     {%- for _i in (1..4) -%}
       {%- assign _last = _cut | slice: -1, 1 -%}
