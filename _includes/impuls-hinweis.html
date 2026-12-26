@@ -1,0 +1,25 @@
+{%- comment -%}
+  Dezenter Hinweis auf den KMUpower Impuls auf der Startseite: eine Textzeile, keine Kachel.
+  Englisch ist Standard, Browser mit deutscher Sprache sehen die deutsche Zeile (gleiche Logik wie auf powerplatformtip.com).
+  Messung ueber utm_source=daily, utm_campaign=impuls-de, utm_content=startseite.
+{%- endcomment -%}
+{%- assign _iu = 'utm_source=daily&amp;utm_medium=page&amp;utm_campaign=impuls-de&amp;utm_content=startseite' -%}
+<p class="text-muted mb-2" id="impuls-en">
+  Read German? The <a href="https://kmupower.com/newsletter?{{ _iu }}">KMUpower Impuls</a> brings one practical case
+  from small and mid-sized businesses using Microsoft 365 and Power Platform by email every Monday, free of charge.
+</p>
+<p class="text-muted mb-2" id="impuls-de" lang="de" hidden>
+  Lieber auf Deutsch? Der <a href="https://kmupower.com/newsletter?{{ _iu }}">KMUpower Impuls</a> kommt jeden Montag per Mail:
+  ein Praxisfall aus dem KMU-Alltag mit Microsoft 365 und Power Platform. Kostenlos und jederzeit abmeldbar.
+</p>
+<script>
+  (function () {
+    try {
+      var n = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+      if (n.indexOf('de') === 0) {
+        document.getElementById('impuls-de').hidden = false;
+        document.getElementById('impuls-en').hidden = true;
+      }
+    } catch (e) { /* englische Zeile bleibt */ }
+  })();
+</script>

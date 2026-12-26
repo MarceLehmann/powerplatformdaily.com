@@ -167,7 +167,7 @@
 }
 
 // 10von10 (22.11.2026): Links im Einleitungstext der Startseite sind unterstrichen, damit sie sich nicht nur durch die Farbe vom Fliesstext unterscheiden (axe link-in-text-block, WCAG 1.4.1).
-.home-intro .lead a {
+.home-intro .lead a, .home-intro [id^="impuls-"] a {
 	text-decoration: underline;
 	text-underline-offset: 0.15em;
 }
