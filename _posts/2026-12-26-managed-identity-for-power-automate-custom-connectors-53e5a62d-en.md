@@ -39,6 +39,12 @@ faq:
 - question: How does the custom connector authentication proxy protect delegated flows?
   answer: It validates the Managed Identity token, permits selected grant types, and
     substitutes its own certificate or managed identity before forwarding the request.
+animation:
+  video: /assets/img/animations/53e5a62dc903d7a19bd9ccc7-en.mp4
+  poster: /assets/img/animations/53e5a62dc903d7a19bd9ccc7-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Three stages show a delegated authentication proxy flow: validate the Managed Identity token, allow selected grant types, then replace the assertion before forwarding the request."
 ---
 
 ## TL;DR

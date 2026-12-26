@@ -935,5 +935,15 @@
     "gif": false,
     "reason": "This is a release summary listing new features and settings, not a concrete 3 to 5 stage procedure stated in the post text.",
     "at": "2026-12-22"
+  },
+  "53e5a62dc903d7a19bd9ccc7": {
+    "gif": true,
+    "reason": "The post states a concrete 3 stage proxy flow for delegated authentication.",
+    "at": "2026-12-26",
+    "evidence": [
+      "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request.",
+      "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request.",
+      "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request."
+    ]
   }
 }

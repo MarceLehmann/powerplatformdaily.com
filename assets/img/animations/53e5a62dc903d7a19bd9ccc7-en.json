@@ -1,0 +1,44 @@
+{
+ "title": "Delegated auth proxy flow",
+ "subtitle": "How the proxy handles Managed Identity for delegated authentication.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "shield",
+   "productLabel": "Power Automate",
+   "title": "Validate the MI token",
+   "actions": [
+    "Managed Identity token",
+    "validate"
+   ],
+   "evidence": "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request."
+  },
+  {
+   "product": "generic",
+   "icon": "filter",
+   "productLabel": "Authentication proxy",
+   "title": "Permit selected grant types",
+   "actions": [
+    "selected grant types",
+    "permits"
+   ],
+   "evidence": "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request."
+  },
+  {
+   "product": "generic",
+   "icon": "arrow",
+   "productLabel": "Authentication proxy",
+   "title": "Substitute and forward request",
+   "actions": [
+    "certificate",
+    "managed identity",
+    "forwarding the request"
+   ],
+   "evidence": "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request."
+  }
+ ],
+ "punchline": [
+  "Keys stay outside",
+  "third party environments"
+ ]
+}

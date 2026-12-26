@@ -42,6 +42,12 @@ faq:
   answer: Er validiert das Managed-Identity-Token, lässt ausgewählte Grant-Typen zu
     und ersetzt die Assertion vor der Weiterleitung durch ein eigenes Zertifikat oder
     eine eigene Managed Identity.
+animation:
+  video: /assets/img/animations/53e5a62dc903d7a19bd9ccc7-de.mp4
+  poster: /assets/img/animations/53e5a62dc903d7a19bd9ccc7-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Drei Schritte zeigen einen Proxy-Ablauf fuer delegierte Authentifizierung: Managed-Identity-Token validieren, ausgewaehlte Grant-Typen zulassen und danach die Assertion vor dem Weiterleiten ersetzen."
 ---
 
 ## TL;DR

@@ -1,0 +1,41 @@
+{
+ "title": "Proxy-Ablauf fuer delegierte Auth",
+ "subtitle": "So verarbeitet der Proxy Managed Identity fuer delegierte Authentifizierung.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "shield",
+   "productLabel": "Power Automate",
+   "title": "MI-Token validieren",
+   "actions": [
+    "Managed Identity token",
+    "validieren"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "filter",
+   "productLabel": "Authentifizierungsproxy",
+   "title": "Ausgewaehlte Grant-Typen zulassen",
+   "actions": [
+    "ausgewaehlte Grant-Typen",
+    "zulassen"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "arrow",
+   "productLabel": "Authentifizierungsproxy",
+   "title": "Assertion ersetzen und senden",
+   "actions": [
+    "Zertifikat",
+    "Managed Identity",
+    "Anfrage weiterleiten"
+   ]
+  }
+ ],
+ "punchline": [
+  "Schluessel bleiben",
+  "ausserhalb der Umgebung"
+ ]
+}
