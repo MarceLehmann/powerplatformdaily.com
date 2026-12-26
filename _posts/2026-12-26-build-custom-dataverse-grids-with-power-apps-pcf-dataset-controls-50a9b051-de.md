@@ -42,6 +42,12 @@ faq:
   answer: Wenn Fachnutzer spezielle Darstellungen wie gesch├ñftsspezifische Kennzeichnungen,
     Gruppierungen oder eigene Interaktionen brauchen; f├╝r kleinere Layoutw├╝nsche
     ist das native Raster meist pflegeleichter.
+animation:
+  video: /assets/img/animations/50a9b0512ec5fb3497793c95-de.mp4
+  poster: /assets/img/animations/50a9b0512ec5fb3497793c95-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge in vier Schritten zeigt das Deklarieren einer DataSet-Eigenschaft im Manifest, das Lesen von Datensaetzen ueber context.parameters.records, Sortierung und Filterung mit dataset.refresh sowie Paging mit loadNextPage."
 ---
 
 ## TL;DR

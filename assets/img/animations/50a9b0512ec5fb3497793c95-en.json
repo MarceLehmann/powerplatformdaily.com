@@ -1,0 +1,58 @@
+{
+ "title": "Build a PCF Dataverse grid",
+ "subtitle": "Declare the dataset, render records, then sort, filter and page through the dataset API.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "Declare a bound DataSet property",
+   "actions": [
+    "manifest",
+    "DataSet",
+    "usage bound"
+   ],
+   "evidence": "Declare a property of type DataSet with usage bound in the manifest."
+  },
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Read and render dataset records",
+   "actions": [
+    "context.parameters.records",
+    "getFormattedValue",
+    "sortedRecordIds"
+   ],
+   "evidence": "records render through context.parameters.records using getFormattedValue and sortedRecordIds."
+  },
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Apply sorting and filtering",
+   "actions": [
+    "dataset.sorting",
+    "dataset.refresh",
+    "refresh"
+   ],
+   "evidence": "Sorting and filtering must go through the dataset with refresh"
+  },
+  {
+   "product": "dataverse",
+   "icon": "arrow",
+   "productLabel": "Dataverse",
+   "title": "Page through more records",
+   "actions": [
+    "loadNextPage",
+    "paging",
+    "first page"
+   ],
+   "evidence": "paging uses loadNextPage, and refresh resets paging to the first page."
+  }
+ ],
+ "punchline": [
+  "Server handles order",
+  "Refresh resets paging"
+ ]
+}

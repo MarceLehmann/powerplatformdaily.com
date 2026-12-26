@@ -1,0 +1,54 @@
+{
+ "title": "PCF Dataverse-Raster erstellen",
+ "subtitle": "Dataset deklarieren, Datensaetze rendern und dann ueber die Dataset-API sortieren, filtern und paginieren.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "doc",
+   "productLabel": "Power Apps",
+   "title": "Gebundene DataSet-Eigenschaft",
+   "actions": [
+    "Manifest",
+    "DataSet",
+    "usage bound"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Datensaetze lesen und rendern",
+   "actions": [
+    "context.parameters.records",
+    "getFormattedValue",
+    "sortedRecordIds"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Sortierung und Filterung anwenden",
+   "actions": [
+    "dataset.sorting",
+    "dataset.refresh",
+    "refresh"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "arrow",
+   "productLabel": "Dataverse",
+   "title": "Weitere Datensaetze paginieren",
+   "actions": [
+    "loadNextPage",
+    "Paging",
+    "erste Seite"
+   ]
+  }
+ ],
+ "punchline": [
+  "Server steuert Reihenfolge",
+  "Refresh setzt Paging zurueck"
+ ]
+}

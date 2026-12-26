@@ -42,6 +42,12 @@ faq:
   answer: When users need specialized presentations such as business-specific indicators,
     grouping or custom record interactions the standard grid cannot deliver. For minor
     layout changes the native grid is usually the lower-maintenance choice.
+animation:
+  video: /assets/img/animations/50a9b0512ec5fb3497793c95-en.mp4
+  poster: /assets/img/animations/50a9b0512ec5fb3497793c95-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step sequence shows declaring a DataSet property in the manifest, reading records through context.parameters.records, sorting and filtering with dataset.refresh, and paging with loadNextPage."
 ---
 
 ## TL;DR

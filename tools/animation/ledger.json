@@ -945,5 +945,26 @@
       "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request.",
       "It validates the Managed Identity token, permits selected grant types, and substitutes its own certificate or managed identity before forwarding the request."
     ]
+  },
+  "9cb62e2a7fb280a90d3935d9": {
+    "gif": false,
+    "reason": "The post is mainly a rollout announcement with availability notes, and it does not state a concrete 3 to 5 stage procedure without guessing steps.",
+    "at": "2026-12-26"
+  },
+  "947287bd2bcc895a32744036": {
+    "gif": false,
+    "reason": "This post is mainly a capability announcement with examples, but it does not state a concrete 3 to 5 stage procedure that can be shown without guessing.",
+    "at": "2026-12-26"
+  },
+  "50a9b0512ec5fb3497793c95": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage build and data handling sequence for a PCF dataset control.",
+    "at": "2026-12-26",
+    "evidence": [
+      "Declare a property of type DataSet with usage bound in the manifest.",
+      "records render through context.parameters.records using getFormattedValue and sortedRecordIds.",
+      "Sorting and filtering must go through the dataset with refresh",
+      "paging uses loadNextPage, and refresh resets paging to the first page."
+    ]
   }
 }
