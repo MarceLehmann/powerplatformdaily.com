@@ -94,6 +94,13 @@
 
   {{ seo_tags }}
 
+  {%- if page.robots -%}
+    <meta name="robots" content="{{ page.robots }}">
+  {%- elsif page.layout != 'redirect' -%}
+    {%- comment -%} Snippet-Steuerung (Checkliste C16): volle Textlänge und grosse Bildvorschau im Suchergebnis erlaubt {%- endcomment -%}
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  {%- endif -%}
+
   {%- if site.social.fediverse_handle %}
     <!-- Fediverse handle/creator -->
     <meta name="fediverse:creator" content="{{ site.social.fediverse_handle }}">

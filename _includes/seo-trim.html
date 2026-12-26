@@ -4,7 +4,8 @@
   1. Text bis max + tol Zeichen: unveraendert (nur gestrippt).
   2. Sonst an einem Satzende (". ") oder Trenner (": ", " – ", " — ", " | ", " - ") kuerzen, so dass ein ganzer
      Satz oder eine ganze Wortgruppe stehen bleibt (hoechstens max, mindestens die Haelfte von max), ohne «…».
-  3. Sonst an der Wortgrenze auf max kuerzen, Satzzeichen und Fuellwoerter am Ende entfernen und «…» anhaengen.
+  3. Sonst an der Wortgrenze auf max kuerzen und Satzzeichen und Fuellwoerter am Ende entfernen, ohne «…»
+     (Massnahmenkatalog GSC Nr. 42, 44, 47: ein Title mit «…» wirkt im Suchergebnis abgeschnitten).
 {%- endcomment -%}
 {%- assign _st = include.text | strip_newlines | strip -%}
 {%- assign _tol = include.tol | default: 0 -%}
@@ -63,6 +64,6 @@
         {%- if _stop contains _probe -%}{%- assign _cut = _words | pop | join: ' ' -%}{%- endif -%}
       {%- endif -%}
     {%- endfor -%}
-    {{- _cut -}}…
+    {{- _cut -}}
   {%- endif -%}
 {%- endif -%}
