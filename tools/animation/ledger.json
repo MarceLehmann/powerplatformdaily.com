@@ -966,5 +966,16 @@
       "Sorting and filtering must go through the dataset with refresh",
       "paging uses loadNextPage, and refresh resets paging to the first page."
     ]
+  },
+  "1e561bafc11cb8cdbdb422fa": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage test pipeline from agent input to flow verification.",
+    "at": "2026-12-28",
+    "evidence": [
+      "the agent reads a contract, starts a flow and writes a Dataverse row",
+      "the agent reads a contract, starts a flow and writes a Dataverse row",
+      "the agent reads a contract, starts a flow and writes a Dataverse row",
+      "checks each flow run in the Power Automate API"
+    ]
   }
 }

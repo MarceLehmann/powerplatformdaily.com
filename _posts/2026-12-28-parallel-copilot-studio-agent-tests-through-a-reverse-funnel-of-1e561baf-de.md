@@ -41,6 +41,12 @@ faq:
     des Testfensters?
   answer: Der Browser l├ñuft auf dem Laptop, die Datei liegt auf dem Server, darum
     muss die Automatisierung die Datei als Bytes senden statt als Pfad.
+animation:
+  video: /assets/img/animations/1e561bafc11cb8cdbdb422fa-de.mp4
+  poster: /assets/img/animations/1e561bafc11cb8cdbdb422fa-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Das Diagramm zeigt einen Copilot Studio Testfall, bei dem der Agent einen Vertrag liest, einen Flow startet, eine Dataverse-Zeile schreibt und das Ergebnis ueber die Power Automate API geprueft wird."
 ---
 
 ## TL;DR

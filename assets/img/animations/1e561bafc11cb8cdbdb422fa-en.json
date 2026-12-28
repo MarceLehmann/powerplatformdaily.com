@@ -1,0 +1,52 @@
+{
+ "title": "Run and verify agent tests",
+ "subtitle": "A Copilot Studio test reads input, starts a flow, writes data and checks the run by API.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Agent reads the contract",
+   "actions": [
+    "test pane",
+    "contract"
+   ],
+   "evidence": "the agent reads a contract, starts a flow and writes a Dataverse row"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "play",
+   "productLabel": "Copilot Studio",
+   "title": "Start the flow from the test",
+   "actions": [
+    "test conversations",
+    "test pane"
+   ],
+   "evidence": "the agent reads a contract, starts a flow and writes a Dataverse row"
+  },
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Flow writes a Dataverse row",
+   "actions": [
+    "Dataverse row"
+   ],
+   "evidence": "the agent reads a contract, starts a flow and writes a Dataverse row"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Check each flow run by API",
+   "actions": [
+    "Power Automate API",
+    "verify each test"
+   ],
+   "evidence": "checks each flow run in the Power Automate API"
+  }
+ ],
+ "punchline": [
+  "Verify runs by API"
+ ]
+}

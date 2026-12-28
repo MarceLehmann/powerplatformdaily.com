@@ -1,0 +1,48 @@
+{
+ "title": "Agent-Tests ausfuehren",
+ "subtitle": "Ein Copilot Studio Test liest Eingaben, startet einen Flow, schreibt Daten und prueft den Run per API.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Agent liest den Vertrag",
+   "actions": [
+    "Testfenster",
+    "Vertrag"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "play",
+   "productLabel": "Copilot Studio",
+   "title": "Flow im Test starten",
+   "actions": [
+    "Testgespraeche",
+    "Testfenster"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Flow schreibt Dataverse-Zeile",
+   "actions": [
+    "Dataverse-Zeile"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Jeden Flow-Run per API pruefen",
+   "actions": [
+    "Power Automate API",
+    "jeden Test pruefen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Runs per API pruefen"
+ ]
+}

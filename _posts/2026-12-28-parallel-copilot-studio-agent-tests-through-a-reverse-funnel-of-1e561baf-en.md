@@ -39,6 +39,12 @@ faq:
 - question: Why does attaching a test file by path fail when automating the test pane?
   answer: The browser runs on the laptop while the file sits on the server, so the
     automation has to send the file as bytes instead.
+animation:
+  video: /assets/img/animations/1e561bafc11cb8cdbdb422fa-en.mp4
+  poster: /assets/img/animations/1e561bafc11cb8cdbdb422fa-en.poster.webp
+  width: 800
+  height: 450
+  alt: "The diagram shows a Copilot Studio test case where the agent reads a contract, starts a flow, writes a Dataverse row, and the result is verified through the Power Automate API."
 ---
 
 ## TL;DR
