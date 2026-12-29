@@ -982,5 +982,16 @@
     "gif": false,
     "reason": "The post mentions an eight step report and a short publish path, but the full ordered sequence is not named and the main procedure would need more than 5 stages.",
     "at": "2026-12-29"
+  },
+  "25e9e5b10bd960d44524b94f": {
+    "gif": true,
+    "reason": "The post names a concrete build sequence: define Dataverse fields, apply Entity-scope business rules, add scoring and mandatory conditions, then use Lead-triggered Power Automate flows.",
+    "at": "2026-12-29",
+    "evidence": [
+      "custom Dataverse columns for fit, budget and readiness",
+      "business rules with Entity scope",
+      "an illustrative 100-point scoring model plus mandatory conditions",
+      "Power Automate flows on the Lead trigger, filtering triggers to avoid loops"
+    ]
   }
 }

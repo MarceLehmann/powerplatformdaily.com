@@ -45,6 +45,12 @@ faq:
   answer: Only the Entity scope reaches the server, so data changed through imports,
     integrations or APIs is covered; form-level scopes apply solely within the chosen
     forms.
+animation:
+  video: /assets/img/animations/25e9e5b10bd960d44524b94f-en.mp4
+  poster: /assets/img/animations/25e9e5b10bd960d44524b94f-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence showing a lead qualification build in Dynamics 365 Sales: add Dataverse columns, apply Entity scope business rules, set scoring and hard conditions, then run Power Automate on the Lead trigger."
 ---
 
 ## TL;DR

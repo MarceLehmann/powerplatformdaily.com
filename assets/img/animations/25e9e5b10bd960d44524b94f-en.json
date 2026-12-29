@@ -1,0 +1,53 @@
+{
+ "title": "Build lead qualification logic",
+ "subtitle": "Map sales rules with Dataverse, business rules, scoring and flows.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Add fit, budget and readiness fields",
+   "actions": [
+    "custom Dataverse columns"
+   ],
+   "evidence": "custom Dataverse columns for fit, budget and readiness"
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Apply business rules at Entity scope",
+   "actions": [
+    "business rules",
+    "Entity scope"
+   ],
+   "evidence": "business rules with Entity scope"
+  },
+  {
+   "product": "generic",
+   "icon": "filter",
+   "productLabel": "Dynamics 365 Sales",
+   "title": "Set scoring and mandatory conditions",
+   "actions": [
+    "lead scoring",
+    "mandatory conditions"
+   ],
+   "evidence": "an illustrative 100-point scoring model plus mandatory conditions"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Trigger flows on Lead",
+   "actions": [
+    "Lead trigger",
+    "filtering triggers"
+   ],
+   "evidence": "Power Automate flows on the Lead trigger, filtering triggers to avoid loops"
+  }
+ ],
+ "punchline": [
+  "Qualification follows",
+  "real sales policies"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "title": "Lead-Qualifizierung aufbauen",
+ "subtitle": "Vertriebsregeln mit Dataverse, Geschäftsregeln, Scoring und Flows abbilden.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Fit, Budget und Bereitschaft anlegen",
+   "actions": [
+    "eigene Dataverse-Spalten"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Geschäftsregeln im Entity-Bereich",
+   "actions": [
+    "Geschäftsregeln",
+    "Entity-Bereich"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "filter",
+   "productLabel": "Dynamics 365 Sales",
+   "title": "Scoring und Pflichtregeln festlegen",
+   "actions": [
+    "Lead-Scoring",
+    "zwingende Bedingungen"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Flows auf Lead ausloesen",
+   "actions": [
+    "Lead-Trigger",
+    "Trigger filtern"
+   ]
+  }
+ ],
+ "punchline": [
+  "Qualifizierung folgt",
+  "echten Vertriebsregeln"
+ ]
+}

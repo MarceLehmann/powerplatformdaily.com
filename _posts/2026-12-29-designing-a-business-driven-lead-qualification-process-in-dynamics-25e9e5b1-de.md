@@ -44,6 +44,12 @@ faq:
   answer: Nur der Entity-Bereich greift auf dem Server, damit sind Daten aus Imports,
     Integrationen und APIs abgedeckt; Formularbereiche wirken ausschließlich in den
     gewählten Formularen.
+animation:
+  video: /assets/img/animations/25e9e5b10bd960d44524b94f-de.mp4
+  poster: /assets/img/animations/25e9e5b10bd960d44524b94f-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ablauf zum Aufbau der Lead-Qualifizierung in Dynamics 365 Sales: Dataverse-Spalten anlegen, Geschäftsregeln im Entity-Bereich anwenden, Scoring und harte Bedingungen festlegen, dann Power Automate mit dem Lead-Trigger nutzen."
 ---
 
 ## TL;DR
