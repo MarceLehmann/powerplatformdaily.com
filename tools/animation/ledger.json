@@ -977,5 +977,10 @@
       "the agent reads a contract, starts a flow and writes a Dataverse row",
       "checks each flow run in the Power Automate API"
     ]
+  },
+  "9f4f59b6438b55f1bedb0281": {
+    "gif": false,
+    "reason": "The post mentions an eight step report and a short publish path, but the full ordered sequence is not named and the main procedure would need more than 5 stages.",
+    "at": "2026-12-29"
   }
 }
