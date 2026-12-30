@@ -39,6 +39,12 @@ faq:
 - question: Wo werden die als unmanaged exportierten Solution-Zip-Dateien gespeichert?
   answer: In einem nach der Umgebung benannten Unterordner unter C:\SolutionBackups,
     wobei für Ordnernamen unzulässige Zeichen durch Unterstriche ersetzt werden.
+animation:
+  video: /assets/img/animations/7656ec11bf2c9c18ecb3b36a-de.mp4
+  poster: /assets/img/animations/7656ec11bf2c9c18ecb3b36a-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Das Diagramm zeigt den Ablauf fuer den Massenexport: Dataverse-Umgebungen auflisten, Loesungen als JSON lesen und dann jede Loesung als unmanaged Zip unter C SolutionBackups exportieren."
 ---
 
 ## TL;DR

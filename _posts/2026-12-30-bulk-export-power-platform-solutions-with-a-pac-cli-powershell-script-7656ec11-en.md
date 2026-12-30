@@ -41,6 +41,12 @@ faq:
 - question: Where are the exported solution zip files saved?
   answer: In a subfolder named after the environment under C:\SolutionBackups, exported
     as unmanaged solutions, with characters invalid in folder names replaced by underscores.
+animation:
+  video: /assets/img/animations/7656ec11bf2c9c18ecb3b36a-en.mp4
+  poster: /assets/img/animations/7656ec11bf2c9c18ecb3b36a-en.poster.webp
+  width: 800
+  height: 450
+  alt: "The diagram shows a bulk export flow: list Dataverse environments, read solutions as JSON, then export each solution as unmanaged zip files into a folder under C SolutionBackups."
 ---
 
 ## TL;DR

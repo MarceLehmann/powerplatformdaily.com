@@ -1,0 +1,41 @@
+{
+ "title": "Dataverse-Loesungen exportieren",
+ "subtitle": "Umgebungen auflisten, Loesungen lesen und als unmanaged Zip exportieren.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "Umgebungen auflisten",
+   "actions": [
+    "pac env list",
+    "pac env who"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "table",
+   "productLabel": "Power Platform CLI",
+   "title": "Loesungen als JSON lesen",
+   "actions": [
+    "pac solution list",
+    "JSON"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "file",
+   "productLabel": "Power Platform CLI",
+   "title": "Unmanaged Zip exportieren",
+   "actions": [
+    "pac solution export",
+    "--managed false",
+    "SolutionBackups"
+   ]
+  }
+ ],
+ "punchline": [
+  "Alle Loesungen exportiert",
+  "Ein Ordner pro Umgebung"
+ ]
+}

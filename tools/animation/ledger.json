@@ -993,5 +993,20 @@
       "an illustrative 100-point scoring model plus mandatory conditions",
       "Power Automate flows on the Lead trigger, filtering triggers to avoid loops"
     ]
+  },
+  "da9a431a6446068468b9083a": {
+    "gif": false,
+    "reason": "The post explains capabilities, requirements and security considerations, but it does not state a concrete 3 to 5 stage procedure.",
+    "at": "2026-12-30"
+  },
+  "7656ec11bf2c9c18ecb3b36a": {
+    "gif": true,
+    "reason": "The post states a clear 3 stage export sequence with named pac commands and output location.",
+    "at": "2026-12-30",
+    "evidence": [
+      "It lists environments with pac env list",
+      "reads solutions as JSON with pac solution list",
+      "then runs pac solution export with --managed false into a per-environment folder under C:\\SolutionBackups."
+    ]
   }
 }

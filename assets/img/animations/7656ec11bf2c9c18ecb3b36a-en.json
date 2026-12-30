@@ -1,0 +1,44 @@
+{
+ "title": "Bulk export Dataverse solutions",
+ "subtitle": "List environments, read solutions, then export unmanaged zip files.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "List environments",
+   "actions": [
+    "pac env list",
+    "pac env who"
+   ],
+   "evidence": "It lists environments with pac env list"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "table",
+   "productLabel": "Power Platform CLI",
+   "title": "Read solutions as JSON",
+   "actions": [
+    "pac solution list",
+    "JSON"
+   ],
+   "evidence": "reads solutions as JSON with pac solution list"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "file",
+   "productLabel": "Power Platform CLI",
+   "title": "Export unmanaged zip files",
+   "actions": [
+    "pac solution export",
+    "--managed false",
+    "SolutionBackups"
+   ],
+   "evidence": "then runs pac solution export with --managed false into a per-environment folder under C:\\SolutionBackups."
+  }
+ ],
+ "punchline": [
+  "All solutions exported",
+  "One folder per environment"
+ ]
+}
