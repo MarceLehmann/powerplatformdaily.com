@@ -38,6 +38,12 @@ faq:
     gesperrt?
   answer: SharePoint kann die Datei noch im Co-Authoring-Modus sehen, sodass eine
     Metadatenänderung wie eine Bearbeitung der Datei behandelt wird.
+animation:
+  video: /assets/img/animations/798bf816d64240cb0f597e00-de.mp4
+  poster: /assets/img/animations/798bf816d64240cb0f597e00-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power-Automate-Flow setzt eine boolesche Sperrvariable, wiederholt ein SharePoint-Metadatenupdate in Do Until, pruift Status 423 und wartet eine Minute bis zum naechsten Versuch, bis die Sperre aufgehoben ist."
 ---
 
 ## TL;DR

@@ -1008,5 +1008,21 @@
       "reads solutions as JSON with pac solution list",
       "then runs pac solution export with --managed false into a per-environment folder under C:\\SolutionBackups."
     ]
+  },
+  "042b0e20daeb8070d12a646a": {
+    "gif": false,
+    "reason": "This is a general availability announcement with feature availability and settings notes, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2027-01-01"
+  },
+  "798bf816d64240cb0f597e00": {
+    "gif": true,
+    "reason": "The post describes a clear retry sequence in Power Automate with four named stages from loop setup to status check and retry.",
+    "at": "2027-01-01",
+    "evidence": [
+      "A Power Automate flow can use a Boolean variable and a Do Until loop to retry a SharePoint metadata update",
+      "use a Boolean variable and a Do Until loop to retry a SharePoint metadata update when a file returns status 423",
+      "Check for status 423, wait one minute between attempts, and configure the variable update after both success and failure",
+      "The pattern uses a 30-minute timeout, one-minute delays, and Configure After settings for successful and failed actions."
+    ]
   }
 }

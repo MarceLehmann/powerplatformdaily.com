@@ -1,0 +1,53 @@
+{
+ "title": "Retry locked SharePoint updates",
+ "subtitle": "Use a Boolean variable and Do Until to wait out file lock status 423.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Set a Boolean lock variable",
+   "actions": [
+    "Boolean variable"
+   ],
+   "evidence": "A Power Automate flow can use a Boolean variable and a Do Until loop to retry a SharePoint metadata update"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Wrap the update in Do Until",
+   "actions": [
+    "Do Until loop",
+    "SharePoint metadata update"
+   ],
+   "evidence": "use a Boolean variable and a Do Until loop to retry a SharePoint metadata update when a file returns status 423"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "search",
+   "productLabel": "SharePoint",
+   "title": "Check for status 423",
+   "actions": [
+    "status 423",
+    "Configure After"
+   ],
+   "evidence": "Check for status 423, wait one minute between attempts, and configure the variable update after both success and failure"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "calendar",
+   "productLabel": "Power Automate",
+   "title": "Delay and retry until unlocked",
+   "actions": [
+    "Delay",
+    "one-minute delays",
+    "30-minute timeout"
+   ],
+   "evidence": "The pattern uses a 30-minute timeout, one-minute delays, and Configure After settings for successful and failed actions."
+  }
+ ],
+ "punchline": [
+  "Retry until lock clears"
+ ]
+}

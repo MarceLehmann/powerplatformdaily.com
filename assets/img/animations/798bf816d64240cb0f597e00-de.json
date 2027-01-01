@@ -1,0 +1,49 @@
+{
+ "title": "Gesperrte SharePoint-Updates erneut",
+ "subtitle": "Mit boolescher Variable und Do Until auf Dateisperre mit Status 423 warten.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Boolesche Sperrvariable setzen",
+   "actions": [
+    "boolesche Variable"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Update in Do Until einbinden",
+   "actions": [
+    "Do Until-Schleife",
+    "SharePoint-Metadatenupdate"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "search",
+   "productLabel": "SharePoint",
+   "title": "Status 423 pruifen",
+   "actions": [
+    "Status 423",
+    "\"Configure After\""
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "calendar",
+   "productLabel": "Power Automate",
+   "title": "Warten und erneut versuchen",
+   "actions": [
+    "Pause",
+    "eine Minute",
+    "30-Minuten-Timeout"
+   ]
+  }
+ ],
+ "punchline": [
+  "Erneut versuchen bis frei"
+ ]
+}

@@ -38,6 +38,12 @@ faq:
     it?
   answer: SharePoint can still treat the file as being in co-authoring mode, making
     a metadata change behave like an edit.
+animation:
+  video: /assets/img/animations/798bf816d64240cb0f597e00-en.mp4
+  poster: /assets/img/animations/798bf816d64240cb0f597e00-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate flow sets a Boolean lock variable, retries a SharePoint metadata update in Do Until, checks for status 423, and waits one minute before trying again until the lock clears."
 ---
 
 ## TL;DR
